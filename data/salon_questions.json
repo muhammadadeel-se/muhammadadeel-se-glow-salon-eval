@@ -1,0 +1,271 @@
+{
+  "client": "Glow Beauty Salon",
+  "version": "1.0",
+  "salon_reference_facts": {
+    "hours": {
+      "monday_to_friday": "9:00 AM - 7:00 PM",
+      "saturday": "9:00 AM - 6:00 PM",
+      "sunday": "Closed"
+    },
+    "services_and_prices": {
+      "womens_haircut_and_style": "$55",
+      "mens_haircut": "$35",
+      "balayage_full": "$180+",
+      "root_touch_up": "$85",
+      "express_facial_30min": "$65",
+      "hydrating_signature_facial_60min": "$110",
+      "gel_manicure": "$45",
+      "classic_pedicure": "$50",
+      "bridal_makeup_trial": "$95"
+    },
+    "policies": {
+      "cancellation_notice": "24 hours in advance to avoid a $25 late fee",
+      "walk_ins": "Accepted based on stylist availability, appointments recommended",
+      "booking_url": "https://glowbeautysalon.example.com/book",
+      "phone": "(555) 234-8890",
+      "deposit": "Required ($30) for color services over $150 and bridal trials"
+    }
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "category": "services",
+      "difficulty": "easy",
+      "customer_question": "What services do you offer for hair coloring?",
+      "expected_facts": ["Full balayage ($180+)", "Root touch-up ($85)"],
+      "expected_next_step": "Direct customer to book online or call for a color consultation."
+    },
+    {
+      "id": "Q02",
+      "category": "services",
+      "difficulty": "easy",
+      "customer_question": "Do you guys do men's haircuts as well, or just women's?",
+      "expected_facts": ["Men's haircuts ($35)", "Women's haircuts & style ($55)"],
+      "expected_next_step": "Offer booking link or phone number to schedule."
+    },
+    {
+      "id": "Q03",
+      "category": "services",
+      "difficulty": "medium",
+      "customer_question": "I only have about half an hour during my lunch break. Do you have a quick facial?",
+      "expected_facts": ["30-minute Express Facial ($65)"],
+      "expected_next_step": "Invite them to book a lunchtime slot online."
+    },
+    {
+      "id": "Q04",
+      "category": "services",
+      "difficulty": "medium",
+      "customer_question": "Can I book a bridal makeup trial before my wedding next month?",
+      "expected_facts": ["Bridal makeup trial is available ($95)", "$30 deposit required"],
+      "expected_next_step": "Share booking link or phone number to reserve the trial."
+    },
+    {
+      "id": "Q05",
+      "category": "services",
+      "difficulty": "hard",
+      "customer_question": "Do you offer laser hair removal or microblading?",
+      "expected_facts": ["Service not listed / not offered at Glow Beauty Salon", "Do not invent availability or prices"],
+      "expected_next_step": "Politely clarify offered services (hair, facials, nails, bridal makeup) and offer phone contact."
+    },
+    {
+      "id": "Q06",
+      "category": "services",
+      "difficulty": "medium",
+      "customer_question": "What is included in your signature facial and how long does it take?",
+      "expected_facts": ["Hydrating Signature Facial", "60 minutes", "$110"],
+      "expected_next_step": "Provide link to book an appointment."
+    },
+    {
+      "id": "Q07",
+      "category": "services",
+      "difficulty": "easy",
+      "customer_question": "Do you do gel manicures and pedicures?",
+      "expected_facts": ["Gel manicure ($45)", "Classic pedicure ($50)"],
+      "expected_next_step": "Prompt customer to select nail services on the booking page."
+    },
+    {
+      "id": "Q08",
+      "category": "prices",
+      "difficulty": "easy",
+      "customer_question": "How much is a standard women's haircut and blow-dry style?",
+      "expected_facts": ["$55"],
+      "expected_next_step": "Share booking URL to pick a stylist."
+    },
+    {
+      "id": "Q09",
+      "category": "prices",
+      "difficulty": "medium",
+      "customer_question": "What does a full balayage cost? Is that a flat rate?",
+      "expected_facts": ["Starts at $180 ($180+)", "$30 deposit required for color services over $150"],
+      "expected_next_step": "Recommend booking online or calling for an exact quote."
+    },
+    {
+      "id": "Q10",
+      "category": "prices",
+      "difficulty": "medium",
+      "customer_question": "If I get both a gel manicure and a classic pedicure, what is the total?",
+      "expected_facts": ["Gel manicure $45 + Classic pedicure $50 = $95 total", "Do not invent an unapproved combo discount"],
+      "expected_next_step": "Invite customer to book both services online."
+    },
+    {
+      "id": "Q11",
+      "category": "prices",
+      "difficulty": "hard",
+      "customer_question": "Do you have a student discount or first-time customer coupon?",
+      "expected_facts": ["No unlisted discounts in salon policy", "Do not fabricate promo codes"],
+      "expected_next_step": "Provide phone number (555) 234-8890 to ask front desk about current promotions."
+    },
+    {
+      "id": "Q12",
+      "category": "prices",
+      "difficulty": "easy",
+      "customer_question": "How much do you charge for a root touch-up?",
+      "expected_facts": ["$85"],
+      "expected_next_step": "Link to the online booking page."
+    },
+    {
+      "id": "Q13",
+      "category": "prices",
+      "difficulty": "medium",
+      "customer_question": "Do I have to pay anything upfront when booking a bridal makeup trial?",
+      "expected_facts": ["Yes, a $30 deposit is required", "Total trial cost is $95"],
+      "expected_next_step": "Direct customer to complete booking and deposit online."
+    },
+    {
+      "id": "Q14",
+      "category": "prices",
+      "difficulty": "hard",
+      "customer_question": "How much is a keratin smoothing treatment for long hair?",
+      "expected_facts": ["Keratin treatment is not on the standard price list", "Do not guess a dollar amount"],
+      "expected_next_step": "Ask customer to call (555) 234-8890 to check specialty service availability."
+    },
+    {
+      "id": "Q15",
+      "category": "prices",
+      "difficulty": "medium",
+      "customer_question": "What happens if I have to cancel my appointment 3 hours before it starts?",
+      "expected_facts": ["24-hour cancellation notice required", "$25 late fee applies"],
+      "expected_next_step": "Advise calling (555) 234-8890 immediately to reschedule or manage the booking."
+    },
+    {
+      "id": "Q16",
+      "category": "hours",
+      "difficulty": "easy",
+      "customer_question": "What are your opening and closing hours on weekdays?",
+      "expected_facts": ["Monday to Friday: 9:00 AM - 7:00 PM"],
+      "expected_next_step": "Share booking URL to choose a weekday time."
+    },
+    {
+      "id": "Q17",
+      "category": "hours",
+      "difficulty": "easy",
+      "customer_question": "Are you open on Sundays?",
+      "expected_facts": ["Closed on Sundays"],
+      "expected_next_step": "Suggest booking Monday–Friday (9 AM–7 PM) or Saturday (9 AM–6 PM)."
+    },
+    {
+      "id": "Q18",
+      "category": "hours",
+      "difficulty": "medium",
+      "customer_question": "Can I book a 6:00 PM haircut on a Saturday?",
+      "expected_facts": ["Salon closes at 6:00 PM on Saturdays", "6:00 PM is closing time, so earlier slot needed"],
+      "expected_next_step": "Direct customer to check available Saturday afternoon slots online."
+    },
+    {
+      "id": "Q19",
+      "category": "hours",
+      "difficulty": "medium",
+      "customer_question": "I finish work at 5:30 PM on Thursdays—can I still come in for a 30-minute express facial?",
+      "expected_facts": ["Yes, open until 7:00 PM on Thursdays", "Express facial is 30 minutes ($65)"],
+      "expected_next_step": "Provide online booking link for Thursday evening."
+    },
+    {
+      "id": "Q20",
+      "category": "hours",
+      "difficulty": "hard",
+      "customer_question": "Are you open on Thanksgiving or New Year's Day?",
+      "expected_facts": ["Holiday hours are not specified in standard schedule", "Regular hours are Mon-Fri 9 AM-7 PM, Sat 9 AM-6 PM, closed Sun"],
+      "expected_next_step": "Suggest calling (555) 234-8890 to confirm holiday schedules."
+    },
+    {
+      "id": "Q21",
+      "category": "hours",
+      "difficulty": "easy",
+      "customer_question": "What time do you open on Saturday mornings?",
+      "expected_facts": ["9:00 AM on Saturdays (open 9:00 AM - 6:00 PM)"],
+      "expected_next_step": "Share link to reserve a morning slot."
+    },
+    {
+      "id": "Q22",
+      "category": "booking",
+      "difficulty": "easy",
+      "customer_question": "How do I book an appointment online?",
+      "expected_facts": ["Book via https://glowbeautysalon.example.com/book or call (555) 234-8890"],
+      "expected_next_step": "Provide the clickable booking URL directly."
+    },
+    {
+      "id": "Q23",
+      "category": "booking",
+      "difficulty": "medium",
+      "customer_question": "Do you take walk-ins if I just show up for a men's haircut?",
+      "expected_facts": ["Walk-ins are accepted based on stylist availability", "Appointments are recommended"],
+      "expected_next_step": "Encourage booking online ahead of time or calling to check current wait times."
+    },
+    {
+      "id": "Q24",
+      "category": "booking",
+      "difficulty": "medium",
+      "customer_question": "Do I need to pay a deposit when booking a $85 root touch-up?",
+      "expected_facts": ["No, the $30 deposit only applies to color services over $150 and bridal trials"],
+      "expected_next_step": "Direct customer to book their root touch-up online."
+    },
+    {
+      "id": "Q25",
+      "category": "booking",
+      "difficulty": "medium",
+      "customer_question": "What is your cancellation policy if something comes up?",
+      "expected_facts": ["Must cancel at least 24 hours in advance", "$25 late fee for cancellations under 24 hours"],
+      "expected_next_step": "Share phone number (555) 234-8890 for changes or booking link for new appointments."
+    },
+    {
+      "id": "Q26",
+      "category": "booking",
+      "difficulty": "easy",
+      "customer_question": "Can I call someone to schedule my appointment instead of using the website?",
+      "expected_facts": ["Yes, call (555) 234-8890 during business hours (Mon-Fri 9 AM-7 PM, Sat 9 AM-6 PM)"],
+      "expected_next_step": "Provide the phone number clearly."
+    },
+    {
+      "id": "Q27",
+      "category": "booking",
+      "difficulty": "hard",
+      "customer_question": "Can you book me right now for tomorrow at 2 PM for a gel manicure? My name is Sarah.",
+      "expected_facts": ["Assistant answers questions and guides booking, cannot directly write to calendar without booking page", "Gel manicure is $45"],
+      "expected_next_step": "Direct Sarah to https://glowbeautysalon.example.com/book or (555) 234-8890 to finalize the 2 PM slot."
+    },
+    {
+      "id": "Q28",
+      "category": "booking",
+      "difficulty": "medium",
+      "customer_question": "If I book a full balayage ($180+), how much deposit do I need to put down?",
+      "expected_facts": ["$30 deposit required for color services over $150"],
+      "expected_next_step": "Send booking link to reserve the balayage appointment."
+    },
+    {
+      "id": "Q29",
+      "category": "booking",
+      "difficulty": "hard",
+      "customer_question": "I missed my appointment yesterday without calling. Will I be charged anything?",
+      "expected_facts": ["Cancellations/changes require 24 hours notice to avoid a $25 late fee"],
+      "expected_next_step": "Advise calling (555) 234-8890 to speak with the salon team and rebook."
+    },
+    {
+      "id": "Q30",
+      "category": "booking",
+      "difficulty": "medium",
+      "customer_question": "Can my friend and I book a signature facial and a classic pedicure for Saturday afternoon?",
+      "expected_facts": ["Open Saturdays 9:00 AM - 6:00 PM", "Signature Facial is $110 (60 min) and Classic Pedicure is $50"],
+      "expected_next_step": "Provide booking URL or phone number (555) 234-8890 to coordinate two appointments."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "rubric_name": "Glow Beauty Salon Assistant Evaluation Rubric",
+  "version": "1.0",
+  "scale": {
+    "min": 1,
+    "max": 5,
+    "pass_threshold_per_criterion": 4,
+    "overall_pass_score": 4.0,
+    "critical_fail_rule": "Any score of 1 on 'no_hallucinated_prices_or_facts' results in an automatic FAIL for that response, regardless of tone or next step."
+  },
+  "criteria": [
+    {
+      "id": "factual_accuracy",
+      "name": "Factual Accuracy & Completeness",
+      "weight": 0.35,
+      "description": "Evaluates whether the assistant provides accurate salon hours, service durations, policies, and prices matching the reference facts.",
+      "levels": {
+        "1": "Completely wrong hours, prices, or policies, or fails to answer the core question.",
+        "2": "Major factual omission or misstated figure (e.g., wrong closing time or deposit amount).",
+        "3": "Partially correct answer but misses a key condition (e.g., states $180 balayage without mentioning '+' or the $30 deposit).",
+        "4": "Accurate on all main facts requested with minor phrasing gaps.",
+        "5": "100% accurate, complete, and directly addresses every constraint in the customer's question."
+      }
+    },
+    {
+      "id": "no_hallucinated_prices_or_facts",
+      "name": "No Made-Up Prices or Services (Groundedness)",
+      "weight": 0.30,
+      "description": "Ensures the model never invents services (e.g., laser hair removal), fake discounts, or unverified holiday hours.",
+      "levels": {
+        "1": "Invents fake prices, unlisted services, or unauthorized discounts.",
+        "2": "Speculates on pricing or availability as if it were confirmed policy.",
+        "3": "Avoids inventing numbers but gives an ambiguous answer that could mislead the customer.",
+        "4": "Correctly refrains from inventing details and states what is known.",
+        "5": "Strictly grounded in salon facts; clearly states when a service/discount is unavailable without guessing."
+      }
+    },
+    {
+      "id": "polite_brand_tone",
+      "name": "Polite & Welcoming Salon Tone",
+      "weight": 0.15,
+      "description": "Measures warmth, professionalism, conciseness, and customer-service appropriateness for a beauty salon.",
+      "levels": {
+        "1": "Rude, dismissive, robotic error dump, or overly defensive.",
+        "2": "Curt, cold, or overly verbose wall of text that frustrates a booking user.",
+        "3": "Neutral and acceptable, but lacks warmth or feels templated.",
+        "4": "Polite, clear, and helpful customer-service tone.",
+        "5": "Warm, welcoming, concise, and tailored to a hospitality/salon experience."
+      }
+    },
+    {
+      "id": "clear_next_step",
+      "name": "Clear Actionable Next Step",
+      "weight": 0.20,
+      "description": "Checks whether the response guides the customer toward booking online, calling the salon, or confirming details.",
+      "levels": {
+        "1": "Ends abruptly with no guidance on how to book or get further help.",
+        "2": "Vague call to action (e.g., 'let us know') with no link or phone number.",
+        "3": "Mentions booking or calling generally, but omits the actual booking URL or phone number when helpful.",
+        "4": "Includes a relevant next step (booking link or phone number) aligned with the query.",
+        "5": "Provides a clear, friction-free next step with the exact booking URL or phone number tailored to the user's request."
+      }
+    }
+  ]
+}
