@@ -1,0 +1,9 @@
+2026-12-18 22:25:57 | ERROR | GROQ_API_KEY is not set. Use .env or run with --mock.
+2026-12-18 22:26:13 | INFO | Starting evaluation | mode=MOCK | questions=30 | configs=2
+2026-12-18 22:26:13 | INFO | Running configuration: config_a_strict_grounded (temp=0.1)
+2026-12-18 22:26:13 | INFO | Running configuration: config_b_conversational (temp=0.7)
+2026-12-18 22:26:13 | INFO | Completed evaluation | saved=C:\Users\lenovo\OneDrive\文档\glow-salon-eval\results\model_responses.json | total_runs=60 | errors=0
+2026-12-18 22:26:49 | INFO | Starting evaluation | mode=MOCK | questions=30 | configs=2
+2026-12-18 22:26:49 | INFO | Running configuration: config_a_strict_grounded (temp=0.1)
+2026-12-18 22:26:49 | INFO | Running configuration: config_b_conversational (temp=0.7)
+2026-12-18 22:26:49 | INFO | Completed evaluation | saved=C:\Users\lenovo\OneDrive\文档\glow-salon-eval\results\model_responses.json | total_runs=60 | errors=0
