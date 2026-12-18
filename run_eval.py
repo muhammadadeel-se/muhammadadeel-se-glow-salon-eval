@@ -2,6 +2,7 @@ import argparse
 import json
 import logging
 import os
+import re
 import sys
 import time
 from datetime import datetime, timezone
@@ -18,6 +19,17 @@ LOGS_DIR = BASE_DIR / "logs"
 
 RESULTS_PATH = RESULTS_DIR / "model_responses.json"
 LOG_PATH = LOGS_DIR / "eval_runner.log"
+
+REFUSAL_PATTERNS = [
+    r"\bi cannot\b",
+    r"\bi can't\b",
+    r"\bi am unable to\b",
+    r"\bi'm unable to\b",
+    r"\bi am not able to\b",
+    r"\bi apologize, but i cannot\b",
+    r"\bas an ai\b.{0,40}\bcannot\b",
+    r"\bi do not have the ability to\b",
+]
 
 
 def setup_logging() -> logging.Logger:
@@ -39,6 +51,19 @@ def setup_logging() -> logging.Logger:
     logger.addHandler(file_handler)
     logger.addHandler(console_handler)
     return logger
+
+
+def classify_response(raw_text: str) -> str:
+    """Classify a 200 OK model reply as 'empty', 'refusal', or 'ok'."""
+    if not raw_text or not raw_text.strip():
+        return "empty"
+
+    lowered = raw_text.strip().lower()
+    for pattern in REFUSAL_PATTERNS:
+        if re.search(pattern, lowered):
+            return "refusal"
+
+    return "ok"
 
 
 def build_configurations(salon_facts: dict[str, Any]) -> list[dict[str, Any]]:
@@ -72,23 +97,25 @@ def build_configurations(salon_facts: dict[str, Any]) -> list[dict[str, Any]]:
     ]
 
 
-def call_model_mock(config: dict[str, Any], question: dict[str, Any]) -> str:
+def call_model_mock(config: dict[str, Any], question: dict[str, Any]) -> tuple[str, str]:
     """Offline fallback for testing the harness without an API key."""
     facts_summary = "; ".join(question["expected_facts"])
     if config["config_id"] == "config_a_strict_grounded":
-        return (
+        text = (
             f"[MOCK {config['config_id']}] {facts_summary}. "
             f"Next step: {question['expected_next_step']}"
         )
-    return (
-        f"[MOCK {config['config_id']}] Hi there! Here is what I know: {facts_summary}. "
-        "Feel free to stop by or reach out anytime!"
-    )
+    else:
+        text = (
+            f"[MOCK {config['config_id']}] Hi there! Here is what I know: {facts_summary}. "
+            "Feel free to stop by or reach out anytime!"
+        )
+    return text, classify_response(text)
 
 
 def call_groq_model(
     client: OpenAI, config: dict[str, Any], customer_question: str
-) -> str:
+) -> tuple[str, str]:
     response = client.chat.completions.create(
         model=config["model"],
         temperature=config["temperature"],
@@ -98,7 +125,9 @@ def call_groq_model(
             {"role": "user", "content": customer_question},
         ],
     )
-    return (response.choices[0].message.content or "").strip()
+    raw_text = response.choices[0].message.content or ""
+    status = classify_response(raw_text)
+    return raw_text, status
 
 
 def run_evaluation(mock: bool = False, delay_seconds: float = 0.5) -> dict[str, Any]:
@@ -133,7 +162,7 @@ def run_evaluation(mock: bool = False, delay_seconds: float = 0.5) -> dict[str, 
     )
 
     records: list[dict[str, Any]] = []
-    error_count = 0
+    status_counts = {"ok": 0, "empty": 0, "refusal": 0, "error": 0}
 
     for config in configs:
         cid = config["config_id"]
@@ -148,16 +177,27 @@ def run_evaluation(mock: bool = False, delay_seconds: float = 0.5) -> dict[str, 
 
             try:
                 if mock:
-                    answer = call_model_mock(config, q)
+                    answer, status = call_model_mock(config, q)
                 else:
                     assert client is not None
-                    answer = call_groq_model(client, config, q["customer_question"])
+                    answer, status = call_groq_model(
+                        client, config, q["customer_question"]
+                    )
+
+                if status in ("empty", "refusal"):
+                    logger.warning(
+                        "Classified as %s | config=%s | question=%s | raw=%r",
+                        status.upper(),
+                        cid,
+                        qid,
+                        answer[:120],
+                    )
             except Exception as exc:
                 status = "error"
                 error_msg = f"{type(exc).__name__}: {exc}"
-                error_count += 1
                 logger.error("Failed on %s | %s | %s", cid, qid, error_msg)
 
+            status_counts[status] += 1
             latency_ms = round((time.perf_counter() - start) * 1000, 1)
 
             records.append(
@@ -185,7 +225,8 @@ def run_evaluation(mock: bool = False, delay_seconds: float = 0.5) -> dict[str, 
         "mode": "mock" if mock else "groq_api",
         "total_questions": len(questions),
         "total_runs": len(records),
-        "total_errors": error_count,
+        "total_errors": status_counts["error"],
+        "status_counts": status_counts,
         "configurations": [
             {
                 "config_id": c["config_id"],
@@ -197,12 +238,17 @@ def run_evaluation(mock: bool = False, delay_seconds: float = 0.5) -> dict[str, 
         "results": records,
     }
 
-    RESULTS_PATH.write_text(json.dumps(output, indent=2, ensure_ascii=False), encoding="utf-8")
+    RESULTS_PATH.write_text(
+        json.dumps(output, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
     logger.info(
-        "Completed evaluation | saved=%s | total_runs=%d | errors=%d",
+        "Completed evaluation | saved=%s | total_runs=%d | ok=%d | empty=%d | refusal=%d | errors=%d",
         RESULTS_PATH,
         len(records),
-        error_count,
+        status_counts["ok"],
+        status_counts["empty"],
+        status_counts["refusal"],
+        status_counts["error"],
     )
     return output
 

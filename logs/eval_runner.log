@@ -7,3 +7,12 @@
 2026-12-18 22:26:49 | INFO | Running configuration: config_a_strict_grounded (temp=0.1)
 2026-12-18 22:26:49 | INFO | Running configuration: config_b_conversational (temp=0.7)
 2026-12-18 22:26:49 | INFO | Completed evaluation | saved=C:\Users\lenovo\OneDrive\文档\glow-salon-eval\results\model_responses.json | total_runs=60 | errors=0
+2026-12-18 22:28:07 | INFO | Starting evaluation | mode=MOCK | questions=30 | configs=2
+2026-12-18 22:28:07 | INFO | Running configuration: config_a_strict_grounded (temp=0.1)
+2026-12-18 22:28:07 | INFO | Running configuration: config_b_conversational (temp=0.7)
+2026-12-18 22:28:07 | INFO | Completed evaluation | saved=C:\Users\lenovo\OneDrive\文档\glow-salon-eval\results\model_responses.json | total_runs=60 | errors=0
+2026-12-18 22:47:51 | ERROR | GROQ_API_KEY is not set. Use .env or run with --mock.
+2026-12-18 22:47:57 | INFO | Starting evaluation | mode=MOCK | questions=30 | configs=2
+2026-12-18 22:47:57 | INFO | Running configuration: config_a_strict_grounded (temp=0.1)
+2026-12-18 22:47:57 | INFO | Running configuration: config_b_conversational (temp=0.7)
+2026-12-18 22:47:57 | INFO | Completed evaluation | saved=C:\Users\lenovo\OneDrive\文档\glow-salon-eval\results\model_responses.json | total_runs=60 | ok=60 | empty=0 | refusal=0 | errors=0
