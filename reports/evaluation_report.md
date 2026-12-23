@@ -33,3 +33,17 @@
 - **Static reference facts:** Prices, hours, and policies are checked against the snapshot in `data/salon_questions.json`. Any real salon update must be mirrored there before re-running.
 - **Unicode & policy normalisation:** Scorer normalises Unicode punctuation and allowlists documented policy amounts ($30, $150); unlisted-price detection is regex-based and may still miss paraphrased prices.
 - **Single-turn scope:** All 30 test cases are single-turn questions; multi-turn follow-ups and live calendar booking integrations are outside this evaluation.
+
+## Cost & Latency Comparison
+
+*Estimated using Groq reference rate ($0.075 / 1M input, $0.30 / 1M output tokens). All token counts and costs explicitly state their unit and whether they are measured or estimated.*
+
+| Config | Requests (n) | Avg Latency (ms / req, measured) | P95 Latency (ms / req, measured) | Avg Input Tokens (tok / req) | Avg Output Tokens (tok / req) | Est. Cost (USD / req) | Est. Cost (USD / 1,000 req) | Est. Monthly Cost (USD / 10k req) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `config_a_strict_grounded` | 30 | 0.1 ms | 0.1 ms | 14.9 (estimated) | 41.9 (estimated) | $0.000014 | $0.0137 | $0.14 |
+| `config_b_conversational` | 30 | 0.1 ms | 0.1 ms | 14.9 (estimated) | 42.4 (estimated) | $0.000014 | $0.0138 | $0.14 |
+
+### Unit & Method Notes
+- **Latency:** Measured wall-clock response time per API call in milliseconds (`ms / req`).
+- **Tokens:** Average prompt and completion tokens **per single request** (`tok / req`), marked as `measured` when returned by the API or `estimated` (~4 chars/token) otherwise.
+- **Cost:** Calculated from average tokens/request using the reference rates above, shown **per request**, **per 1,000 requests**, and projected for **10,000 requests/month**.
