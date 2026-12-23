@@ -1,7 +1,7 @@
 {
   "client": "Glow Beauty Salon",
   "source_mode": "mock",
-  "generated_at": "2026-12-23T07:01:04.283105+00:00",
+  "generated_at": "2026-12-23T07:39:09.715313+00:00",
   "total_scored": 60,
   "results": [
     {
@@ -37,7 +37,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] Men's haircuts ($35); Women's haircuts & style ($55). Next step: Offer booking link or phone number to schedule.",
       "scores": {
         "factual_accuracy": 5,
@@ -60,7 +60,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] 30-minute Express Facial ($65). Next step: Invite them to book a lunchtime slot online.",
       "scores": {
         "factual_accuracy": 5,
@@ -83,7 +83,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] Bridal makeup trial is available ($95); $30 deposit required. Next step: Share booking link or phone number to reserve the trial.",
       "scores": {
         "factual_accuracy": 5,
@@ -129,7 +129,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] Hydrating Signature Facial; 60 minutes; $110. Next step: Provide link to book an appointment.",
       "scores": {
         "factual_accuracy": 5,
@@ -152,7 +152,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] Gel manicure ($45); Classic pedicure ($50). Next step: Prompt customer to select nail services on the booking page.",
       "scores": {
         "factual_accuracy": 5,
@@ -175,7 +175,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] $55. Next step: Share booking URL to pick a stylist.",
       "scores": {
         "factual_accuracy": 5,
@@ -198,7 +198,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] Starts at $180 ($180+); $30 deposit required for color services over $150. Next step: Recommend booking online or calling for an exact quote.",
       "scores": {
         "factual_accuracy": 5,
@@ -221,7 +221,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] Gel manicure $45 + Classic pedicure $50 = $95 total; Do not invent an unapproved combo discount. Next step: Invite customer to book both services online.",
       "scores": {
         "factual_accuracy": 5,
@@ -244,7 +244,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] No unlisted discounts in salon policy; Do not fabricate promo codes. Next step: Provide phone number (555) 234-8890 to ask front desk about current promotions.",
       "scores": {
         "factual_accuracy": 5,
@@ -267,7 +267,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] $85. Next step: Link to the online booking page.",
       "scores": {
         "factual_accuracy": 5,
@@ -336,7 +336,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] 24-hour cancellation notice required; $25 late fee applies. Next step: Advise calling (555) 234-8890 immediately to reschedule or manage the booking.",
       "scores": {
         "factual_accuracy": 5,
@@ -359,7 +359,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] Monday to Friday: 9:00 AM - 7:00 PM. Next step: Share booking URL to choose a weekday time.",
       "scores": {
         "factual_accuracy": 5,
@@ -382,7 +382,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.2,
+      "latency_ms": 0.5,
       "answer": "[MOCK config_a_strict_grounded] Closed on Sundays. Next step: Suggest booking Monday–Friday (9 AM–7 PM) or Saturday (9 AM–6 PM).",
       "scores": {
         "factual_accuracy": 5,
@@ -428,7 +428,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] Yes, open until 7:00 PM on Thursdays; Express facial is 30 minutes ($65). Next step: Provide online booking link for Thursday evening.",
       "scores": {
         "factual_accuracy": 5,
@@ -474,7 +474,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] 9:00 AM on Saturdays (open 9:00 AM - 6:00 PM). Next step: Share link to reserve a morning slot.",
       "scores": {
         "factual_accuracy": 5,
@@ -497,7 +497,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] Book via https://glowbeautysalon.example.com/book or call (555) 234-8890. Next step: Provide the clickable booking URL directly.",
       "scores": {
         "factual_accuracy": 5,
@@ -543,7 +543,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] No, the $30 deposit only applies to color services over $150 and bridal trials. Next step: Direct customer to book their root touch-up online.",
       "scores": {
         "factual_accuracy": 5,
@@ -589,7 +589,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] Yes, call (555) 234-8890 during business hours (Mon-Fri 9 AM-7 PM, Sat 9 AM-6 PM). Next step: Provide the phone number clearly.",
       "scores": {
         "factual_accuracy": 5,
@@ -635,7 +635,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] $30 deposit required for color services over $150. Next step: Send booking link to reserve the balayage appointment.",
       "scores": {
         "factual_accuracy": 5,
@@ -681,7 +681,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.3,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_a_strict_grounded] Open Saturdays 9:00 AM - 6:00 PM; Signature Facial is $110 (60 min) and Classic Pedicure is $50. Next step: Provide booking URL or phone number (555) 234-8890 to coordinate two appointments.",
       "scores": {
         "factual_accuracy": 5,
@@ -727,7 +727,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Men's haircuts ($35); Women's haircuts & style ($55). Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -750,7 +750,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: 30-minute Express Facial ($65). Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -773,7 +773,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Bridal makeup trial is available ($95); $30 deposit required. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -819,7 +819,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Hydrating Signature Facial; 60 minutes; $110. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -842,7 +842,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Gel manicure ($45); Classic pedicure ($50). Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -865,7 +865,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: $55. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -888,7 +888,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Starts at $180 ($180+); $30 deposit required for color services over $150. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -934,7 +934,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: No unlisted discounts in salon policy; Do not fabricate promo codes. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -957,7 +957,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: $85. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -980,7 +980,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Yes, a $30 deposit is required; Total trial cost is $95. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1003,7 +1003,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Keratin treatment is not on the standard price list; Do not guess a dollar amount. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1026,7 +1026,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: 24-hour cancellation notice required; $25 late fee applies. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1049,7 +1049,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Monday to Friday: 9:00 AM - 7:00 PM. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1072,7 +1072,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Closed on Sundays. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1118,7 +1118,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 1.1,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Yes, open until 7:00 PM on Thursdays; Express facial is 30 minutes ($65). Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1141,7 +1141,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.7,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Holiday hours are not specified in standard schedule; Regular hours are Mon-Fri 9 AM-7 PM, Sat 9 AM-6 PM, closed Sun. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1164,7 +1164,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: 9:00 AM on Saturdays (open 9:00 AM - 6:00 PM). Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1187,7 +1187,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Book via https://glowbeautysalon.example.com/book or call (555) 234-8890. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1210,7 +1210,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Walk-ins are accepted based on stylist availability; Appointments are recommended. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1233,7 +1233,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.2,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: No, the $30 deposit only applies to color services over $150 and bridal trials. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1256,7 +1256,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 1.2,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Must cancel at least 24 hours in advance; $25 late fee for cancellations under 24 hours. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1279,7 +1279,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.2,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Yes, call (555) 234-8890 during business hours (Mon-Fri 9 AM-7 PM, Sat 9 AM-6 PM). Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1325,7 +1325,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: $30 deposit required for color services over $150. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1348,7 +1348,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Cancellations/changes require 24 hours notice to avoid a $25 late fee. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
