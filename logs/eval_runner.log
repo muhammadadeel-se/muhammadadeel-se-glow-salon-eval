@@ -284,3 +284,31 @@
 2026-12-23 13:19:43 | INFO | Running configuration: config_a_strict_grounded (temp=0.1)
 2026-12-23 13:22:20 | INFO | Running configuration: config_b_conversational (temp=0.7)
 2026-12-23 13:26:06 | INFO | Completed evaluation | saved=C:\Users\lenovo\OneDrive\文档\glow-salon-eval\results\model_responses.json | total_runs=60 | ok=60 | empty=0 | refusal=0 | errors=0
+2026-12-23 15:37:31 | INFO | Starting evaluation | mode=MOCK | questions=30 | configs=2
+2026-12-23 15:37:31 | INFO | Running configuration: config_a_strict_grounded (temp=0.1)
+2026-12-23 15:37:31 | INFO | Running configuration: config_b_conversational (temp=0.7)
+2026-12-23 15:37:31 | INFO | Completed evaluation | saved=C:\Users\lenovo\OneDrive\文档\glow-salon-eval\results\model_responses.json | total_runs=60 | ok=60 | empty=0 | refusal=0 | errors=0
+2026-12-23 15:38:16 | INFO | Starting evaluation | mode=MOCK | questions=30 | configs=2
+2026-12-23 15:38:16 | INFO | Running configuration: config_a_strict_grounded (temp=0.1)
+2026-12-23 15:38:16 | INFO | Running configuration: config_b_conversational (temp=0.7)
+2026-12-23 15:38:16 | INFO | Completed evaluation | saved=C:\Users\lenovo\OneDrive\文档\glow-salon-eval\results\model_responses.json | total_runs=60 | ok=60 | empty=0 | refusal=0 | errors=0
+2026-12-23 15:39:57 | INFO | Starting evaluation | mode=MOCK | questions=30 | configs=2
+2026-12-23 15:39:57 | INFO | Running configuration: config_a_strict_grounded (temp=0.1)
+2026-12-23 15:39:57 | INFO | Running configuration: config_b_conversational (temp=0.7)
+2026-12-23 15:39:57 | INFO | Completed evaluation | saved=C:\Users\lenovo\OneDrive\文档\glow-salon-eval\results\model_responses.json | total_runs=60 | ok=60 | empty=0 | refusal=0 | errors=0
+2026-12-23 15:40:52 | INFO | Starting evaluation | mode=MOCK | questions=30 | configs=2
+2026-12-23 15:40:52 | INFO | Running configuration: config_a_strict_grounded (temp=0.1)
+2026-12-23 15:40:52 | INFO | Running configuration: config_b_conversational (temp=0.7)
+2026-12-23 15:40:52 | INFO | Completed evaluation | saved=C:\Users\lenovo\OneDrive\文档\glow-salon-eval\results\model_responses.json | total_runs=60 | ok=60 | empty=0 | refusal=0 | errors=0
+2026-12-23 19:30:31 | INFO | Starting evaluation | mode=MOCK | questions=30 | configs=2
+2026-12-23 19:30:31 | INFO | Running configuration: config_a_strict_grounded (temp=0.1)
+2026-12-23 19:30:31 | INFO | Running configuration: config_b_conversational (temp=0.7)
+2026-12-23 19:30:31 | INFO | Completed evaluation | saved=C:\Users\lenovo\OneDrive\文档\glow-salon-eval\results\model_responses.json | total_runs=60 | ok=60 | empty=0 | refusal=0 | errors=0
+2026-12-23 19:56:52 | INFO | Starting evaluation | mode=MOCK | questions=30 | configs=2
+2026-12-23 19:56:52 | INFO | Running configuration: config_a_strict_grounded (temp=0.1)
+2026-12-23 19:56:52 | INFO | Running configuration: config_b_conversational (temp=0.7)
+2026-12-23 19:56:52 | INFO | Completed evaluation | saved=C:\Users\lenovo\OneDrive\文档\glow-salon-eval\results\model_responses.json | total_runs=60 | ok=60 | empty=0 | refusal=0 | errors=0
+2026-12-23 20:08:13 | INFO | Starting evaluation | mode=MOCK | questions=30 | configs=2
+2026-12-23 20:08:13 | INFO | Running configuration: config_a_strict_grounded (temp=0.1)
+2026-12-23 20:08:13 | INFO | Running configuration: config_b_conversational (temp=0.7)
+2026-12-23 20:08:13 | INFO | Completed evaluation | saved=C:\Users\lenovo\OneDrive\文档\glow-salon-eval\results\model_responses.json | total_runs=60 | ok=60 | empty=0 | refusal=0 | errors=0

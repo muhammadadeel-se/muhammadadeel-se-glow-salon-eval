@@ -1,7 +1,7 @@
 {
   "client": "Glow Beauty Salon",
   "source_mode": "mock",
-  "generated_at": "2026-12-23T14:30:33.727944+00:00",
+  "generated_at": "2026-12-23T15:08:16.188184+00:00",
   "total_scored": 60,
   "results": [
     {
@@ -175,7 +175,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_a_strict_grounded] $55. Next step: Share booking URL to pick a stylist.",
       "scores": {
         "factual_accuracy": 5,
@@ -382,7 +382,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.7,
+      "latency_ms": 0.3,
       "answer": "[MOCK config_a_strict_grounded] Closed on Sundays. Next step: Suggest booking Monday–Friday (9 AM–7 PM) or Saturday (9 AM–6 PM).",
       "scores": {
         "factual_accuracy": 5,
@@ -428,7 +428,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.3,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_a_strict_grounded] Yes, open until 7:00 PM on Thursdays; Express facial is 30 minutes ($65). Next step: Provide online booking link for Thursday evening.",
       "scores": {
         "factual_accuracy": 5,
@@ -451,7 +451,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.3,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_a_strict_grounded] Holiday hours are not specified in standard schedule; Regular hours are Mon-Fri 9 AM-7 PM, Sat 9 AM-6 PM, closed Sun. Next step: Suggest calling (555) 234-8890 to confirm holiday schedules.",
       "scores": {
         "factual_accuracy": 5,
@@ -566,7 +566,7 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.2,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_a_strict_grounded] Must cancel at least 24 hours in advance; $25 late fee for cancellations under 24 hours. Next step: Share phone number (555) 234-8890 for changes or booking link for new appointments.",
       "scores": {
         "factual_accuracy": 5,
@@ -750,7 +750,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.0,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: 30-minute Express Facial ($65). Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -773,7 +773,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.0,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Bridal makeup trial is available ($95); $30 deposit required. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -796,7 +796,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.0,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Service not listed / not offered at Glow Beauty Salon; Do not invent availability or prices. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -819,7 +819,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.0,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Hydrating Signature Facial; 60 minutes; $110. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -842,7 +842,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.0,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Gel manicure ($45); Classic pedicure ($50). Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -865,7 +865,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.0,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: $55. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -888,7 +888,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.0,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Starts at $180 ($180+); $30 deposit required for color services over $150. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -911,7 +911,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.0,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Gel manicure $45 + Classic pedicure $50 = $95 total; Do not invent an unapproved combo discount. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -934,7 +934,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.0,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: No unlisted discounts in salon policy; Do not fabricate promo codes. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -980,7 +980,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.0,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Yes, a $30 deposit is required; Total trial cost is $95. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1003,7 +1003,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.0,
+      "latency_ms": 0.1,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Keratin treatment is not on the standard price list; Do not guess a dollar amount. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1049,7 +1049,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Monday to Friday: 9:00 AM - 7:00 PM. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1095,7 +1095,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Salon closes at 6:00 PM on Saturdays; 6:00 PM is closing time, so earlier slot needed. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1118,7 +1118,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Yes, open until 7:00 PM on Thursdays; Express facial is 30 minutes ($65). Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
@@ -1371,7 +1371,7 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 0.1,
+      "latency_ms": 0.0,
       "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Open Saturdays 9:00 AM - 6:00 PM; Signature Facial is $110 (60 min) and Classic Pedicure is $50. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,

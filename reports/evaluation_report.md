@@ -3,14 +3,14 @@
 - **Rubric:** Glow Beauty Salon Assistant Evaluation Rubric
 - **Input Run Mode:** `mock`
 - **Total Scored Runs:** 60 (30 questions × 2 configurations)
-- **Generated:** 2026-12-23 14:30 UTC
+- **Generated:** 2026-12-23 15:08 UTC
 
 ## 1. Overall Configuration Comparison
 
 | Configuration | Runs | Weighted Avg (1–5) | Pass Rate | Factual (35%) | Grounded (30%) | Tone (15%) | Next Step (20%) | Critical Fails | Non-Answers | Avg Latency |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `config_a_strict_grounded` | 30 | **4.32** | 96.7% | 5.00 | 5.00 | 3.00 | 3.10 | 0 | 0 | 0.1 ms |
-| `config_b_conversational` | 30 | **4.26** | 100.0% | 5.00 | 5.00 | 5.00 | 1.30 | 0 | 0 | 0.0 ms |
+| `config_b_conversational` | 30 | **4.26** | 100.0% | 5.00 | 5.00 | 5.00 | 1.30 | 0 | 0 | 0.1 ms |
 
 ## 2. Average Weighted Score by Category
 
