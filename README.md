@@ -38,3 +38,8 @@ An automated evaluation harness and interactive Streamlit web app for benchmarki
 ```bash
 python -m pip install -r requirements.txt
 python -m streamlit run app.py
+## Cost, Latency & Security
+
+- **Security Review:** See [SECURITY_REVIEW.md](SECURITY_REVIEW.md) for documented risks (API key exposure, prompt injection, malformed uploads, hallucinated pricing) and mitigations.
+- **Reproduce Cost & Latency Measurements:** Run `python cost_latency_report.py` to read `results/model_responses.json`, print the comparison table with explicit units (`ms / req`, `tok / req`, `USD / req`, `USD / 1,000 req`, `USD / 10k req/month`) and `measured` vs. `estimated` labels, and update the `## Cost & Latency Comparison` section in `reports/evaluation_report.md`.
+
