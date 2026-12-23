@@ -1,13 +1,16 @@
-## Task 2: Automated Evaluation Runner (`run_eval.py`)
+## Task 3: Automated Scoring & Comparison Report (`score_and_report.py`)
 
-Runs every question in `data/salon_questions.json` against **two model configurations** using the **Groq free tier** (`llama-3.1-8b-instant` via OpenAI-compatible endpoint) and saves outputs to `results/model_responses.json` with full execution and error logs in `logs/eval_runner.log`.
+`score_and_report.py` applies the 4 weighted criteria from `data/scoring_rubric.json` to every saved reply in `results/model_responses.json`, saves per-question scores to `results/scored_results.json`, and uses **Pandas** to generate the client-facing comparison report at `reports/evaluation_report.md`.
 
-### Model Configurations Compared
-1. **`config_a_strict_grounded`** (`temperature=0.1`): Strict grounding prompt prohibiting invented prices, services, discounts, or holiday hours.
-2. **`config_b_conversational`** (`temperature=0.7`): Relaxed, friendly receptionist prompt to test whether higher creativity introduces hallucinations.
+### How Scoring Works
+- **Factual Accuracy & Completeness (35%):** Keyword/fact overlap against each question's `expected_facts` in `data/salon_questions.json`.
+- **No Made-Up Prices or Services (30%):** Regex checks against canonical salon prices (`$25`–`$180`), unlisted services (e.g., laser hair removal, microblading, keratin), and fabricated discounts. Any hallucination scores `1` and triggers `critical_fail = True`, forcing `passed = False` regardless of other criteria.
+- **Polite & Welcoming Salon Tone (15%):** Checks welcoming phrasing, conciseness, and absence of rude wording.
+- **Clear Actionable Next Step (20%):** Checks for the booking URL (`https://glowbeautysalon.example.com/book`) and/or phone number (`(555) 234-8890`).
+- **Non-Answer Handling:** Any reply marked `empty`, `refusal`, `truncated`, `filtered`, or `error` by `run_eval.py` is flagged `non_answer = True` and failed automatically so it never inflates accuracy scores.
 
-### Setup & Run Instructions (Windows PowerShell)
+### Regenerate the Report & Run Tests (PowerShell)
 ```powershell
-pip install -r requirements.txt
-Copy-Item .env.example .env
-# Edit .env and paste your free GROQ_API_KEY from [https://console.groq.com/keys](https://console.groq.com/keys)
+python -m pip install -r requirements.txt
+python score_and_report.py
+python -m pytest -q
