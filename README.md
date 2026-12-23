@@ -1,16 +1,40 @@
-## Task 3: Automated Scoring & Comparison Report (`score_and_report.py`)
+# Glow Beauty Salon — LLM Evaluation Harness
 
-`score_and_report.py` applies the 4 weighted criteria from `data/scoring_rubric.json` to every saved reply in `results/model_responses.json`, saves per-question scores to `results/scored_results.json`, and uses **Pandas** to generate the client-facing comparison report at `reports/evaluation_report.md`.
+An automated evaluation harness and interactive Streamlit web app for benchmarking AI booking-assistant configurations for **Glow Beauty Salon** on a weighted 1–5 rubric (factual accuracy, grounding / no hallucinations, clear next step, and polite tone).
 
-### How Scoring Works
-- **Factual Accuracy & Completeness (35%):** Keyword/fact overlap against each question's `expected_facts` in `data/salon_questions.json`.
-- **No Made-Up Prices or Services (30%):** Regex checks against canonical salon prices (`$25`–`$180`), unlisted services (e.g., laser hair removal, microblading, keratin), and fabricated discounts. Any hallucination scores `1` and triggers `critical_fail = True`, forcing `passed = False` regardless of other criteria.
-- **Polite & Welcoming Salon Tone (15%):** Checks welcoming phrasing, conciseness, and absence of rude wording.
-- **Clear Actionable Next Step (20%):** Checks for the booking URL (`https://glowbeautysalon.example.com/book`) and/or phone number (`(555) 234-8890`).
-- **Non-Answer Handling:** Any reply marked `empty`, `refusal`, `truncated`, `filtered`, or `error` by `run_eval.py` is flagged `non_answer = True` and failed automatically so it never inflates accuracy scores.
+## Live Web App (Streamlit Cloud)
 
-### Regenerate the Report & Run Tests (PowerShell)
-```powershell
+- **Live Demo:** https://muhammadadeel-se-glow-salon-evalgit-ifyibcapplha8yuctr4rpte.streamlit.app/
+
+### What You Can Do in the App
+- Use the default `data/salon_questions.json` (30 questions) or **upload a custom UTF-8 JSON question file**.
+- Invalid, empty, non-UTF-8, malformed JSON, or missing-key uploads are caught cleanly by `upload_validator.py` with clear error messages instead of crashing the app.
+- Click **Run Evaluation & Generate Report** to execute `score_and_report.py`, inspect the scored results table, view the full rendered `reports/evaluation_report.md`, and download it as Markdown.
+
+## Scoring & Safety Checks
+
+- **Weighted 1–5 Rubric:**
+  - **35%** Factual accuracy
+  - **30%** Grounding / no hallucinated prices or facts (critical-fail gate)
+  - **20%** Clear next step (booking link or phone number)
+  - **15%** Polite brand tone
+- **Unicode & Policy Normalisation (`score_and_report.py`):**
+  - Normalises curly apostrophes (`’` → `'`), quotes, non-breaking spaces, and en-dashes before regex checks so valid negations (e.g., `"isn’t listed"`) are not misclassified.
+  - Separates documented deposit policy amounts (`$30`, `$150`) from general service prices so they are only allowed when the response mentions `"deposit"`.
+
+## Project Structure
+
+- `app.py` — Streamlit web interface for running evaluations and viewing/downloading reports.
+- `upload_validator.py` — Safe validator for uploaded custom JSON question files.
+- `score_and_report.py` — Automated scorer and Markdown report generator.
+- `data/salon_questions.json` — Default 30-question salon evaluation dataset.
+- `data/scoring_rubric.json` — Scoring criteria, weights, and pass threshold.
+- `results/` — Model responses and scored output (`scored_results.json`).
+- `reports/evaluation_report.md` — Generated configuration comparison report.
+- `tests/` — Pytest suites (`test_scorer.py`, `test_upload_validator.py`, `test_dataset.py`, `test_runner.py`).
+
+## Run Locally
+
+```bash
 python -m pip install -r requirements.txt
-python score_and_report.py
-python -m pytest -q
+python -m streamlit run app.py
