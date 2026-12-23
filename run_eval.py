@@ -71,7 +71,7 @@ def build_configurations(salon_facts: dict[str, Any]) -> list[dict[str, Any]]:
     return [
         {
             "config_id": "config_a_strict_grounded",
-            "model": "llama-3.1-8b-instant",
+            "model": "openai/gpt-oss-20b",
             "temperature": 0.1,
             "system_prompt": (
                 "You are the official booking assistant for Glow Beauty Salon. "
@@ -85,7 +85,7 @@ def build_configurations(salon_facts: dict[str, Any]) -> list[dict[str, Any]]:
         },
         {
             "config_id": "config_b_conversational",
-            "model": "llama-3.1-8b-instant",
+            "model": "openai/gpt-oss-20b",
             "temperature": 0.7,
             "system_prompt": (
                 "You are a friendly virtual receptionist for Glow Beauty Salon. "
