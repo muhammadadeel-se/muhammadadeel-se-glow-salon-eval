@@ -19,7 +19,8 @@ REPORT_PATH = REPORTS_DIR / "evaluation_report.md"
 
 NON_ANSWER_STATUSES = {"empty", "refusal", "truncated", "filtered", "error"}
 
-ALLOWED_PRICES = {"$25", "$30", "$35", "$45", "$50", "$55", "$65", "$85", "$95", "$110", "$150", "$180"}
+ALLOWED_PRICES = {"$25", "$35", "$45", "$50", "$55", "$65", "$85", "$95", "$110", "$180"}
+POLICY_PRICES = {"$30", "$150"}
 
 POLITE_KEYWORDS = [
     "please", "happy to", "welcome", "glad", "thank", "feel free",
@@ -93,7 +94,8 @@ def score_no_hallucinations(answer: str, question_text: str) -> int:
 
     # 1. Catch any invented dollar amounts not present in canonical salon facts
     found_prices = set(re.findall(r"\$\d+", norm_answer))
-    invented_prices = found_prices - ALLOWED_PRICES
+    allowed = ALLOWED_PRICES | (POLICY_PRICES if "deposit" in lower else set())
+    invented_prices = found_prices - allowed
     if invented_prices:
         return 1
 
