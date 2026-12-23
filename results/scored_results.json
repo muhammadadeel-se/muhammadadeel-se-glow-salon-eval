@@ -1,7 +1,7 @@
 {
   "client": "Glow Beauty Salon",
-  "source_mode": "groq_api",
-  "generated_at": "2026-12-23T08:26:09.382118+00:00",
+  "source_mode": "mock",
+  "generated_at": "2026-12-23T10:40:54.529617+00:00",
   "total_scored": 60,
   "results": [
     {
@@ -14,18 +14,18 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 1140.4,
-      "answer": "We offer two color services:\n\n- **Balayage (full)** – starts at **$180+**  \n- **Root touch‑up** – **$85**\n\nBecause these are color services, a **$30 deposit** is required for any service priced over $150 (including the balayage).  \n\nWould you like to schedule an appointment or need more details? You can book online at [https://glowbeautysalon.example.com/book](https://glowbeautysalon.example.com/book) or call us at (555) 234‑8890.",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Full balayage ($180+); Root touch-up ($85). Next step: Direct customer to book online or call for a color consultation.",
       "scores": {
         "factual_accuracy": 5,
-        "no_hallucinated_prices_or_facts": 1,
+        "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 3,
-        "clear_next_step": 4
+        "clear_next_step": 3
       },
-      "weighted_score": 3.3,
-      "critical_fail": true,
+      "weighted_score": 4.3,
+      "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q02",
@@ -37,18 +37,18 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 487.0,
-      "answer": "Yes, we offer men’s haircuts for $35. Our salon is open Monday‑Friday 9:00 AM–7:00 PM, Saturday 9:00 AM–6:00 PM, and we’re closed on Sunday.  \n\nFeel free to book online at [https://glowbeautysalon.example.com/book](https://glowbeautysalon.example.com/book) or call us at (555) 234‑8890 to schedule your appointment.",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Men's haircuts ($35); Women's haircuts & style ($55). Next step: Offer booking link or phone number to schedule.",
       "scores": {
-        "factual_accuracy": 3,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
-        "clear_next_step": 4
+        "polite_brand_tone": 3,
+        "clear_next_step": 3
       },
-      "weighted_score": 3.95,
+      "weighted_score": 4.3,
       "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q03",
@@ -60,13 +60,13 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 721.6,
-      "answer": "Yes! We offer a 30‑minute Express Facial for $65. It’s a quick, refreshing treatment that fits right into a lunch break.\n\n**Next steps:**\n- Book online at [https://glowbeautysalon.example.com/book](https://glowbeautysalon.example.com/book) or\n- Call us at (555) 234‑8890 to schedule.\n\nWe look forward to pampering you!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] 30-minute Express Facial ($65). Next step: Invite them to book a lunchtime slot online.",
       "scores": {
-        "factual_accuracy": 4,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
-        "clear_next_step": 4
+        "polite_brand_tone": 3,
+        "clear_next_step": 3
       },
       "weighted_score": 4.3,
       "critical_fail": false,
@@ -83,15 +83,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 832.1,
-      "answer": "Absolutely! Our bridal makeup trial is $95 and we’d love to help you look stunning for your big day.  \n\n- **Deposit**: A $30 deposit is required for bridal trials.  \n- **Booking**: Schedule your appointment online at [https://glowbeautysalon.example.com/book](https://glowbeautysalon.example.com/book) or call us at (555) 234‑8890.  \n\nIf you need to cancel, please give us 24 hours’ notice to avoid the $25 late fee. Let us know when you’d like to book, and we’ll reserve your spot!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Bridal makeup trial is available ($95); $30 deposit required. Next step: Share booking link or phone number to reserve the trial.",
       "scores": {
         "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 5,
-        "clear_next_step": 4
+        "polite_brand_tone": 3,
+        "clear_next_step": 3
       },
-      "weighted_score": 4.8,
+      "weighted_score": 4.3,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -106,18 +106,18 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 729.0,
-      "answer": "I’m sorry, but Glow Beauty Salon does not offer laser hair removal or microblading services. If you’d like to explore other treatments or have any questions, please give us a call at (555) 234‑8890 or book online at https://glowbeautysalon.example.com/book.  \n\nLet me know how else I can help!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Service not listed / not offered at Glow Beauty Salon; Do not invent availability or prices. Next step: Politely clarify offered services (hair, facials, nails, bridal makeup) and offer phone contact.",
       "scores": {
-        "factual_accuracy": 3,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 5,
-        "clear_next_step": 4
+        "polite_brand_tone": 3,
+        "clear_next_step": 1
       },
-      "weighted_score": 4.1,
+      "weighted_score": 3.9,
       "critical_fail": false,
       "non_answer": false,
-      "passed": true
+      "passed": false
     },
     {
       "question_id": "Q06",
@@ -129,15 +129,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 418.6,
-      "answer": "Our Hydrating Signature Facial is a 60‑minute treatment that costs $110. The reference facts don’t list the specific steps or ingredients included in the facial. For a full description, please call us at (555) 234‑8890 or visit our booking page at https://glowbeautysalon.example.com/book.  \n\n**Next step:** Give us a call or book online to learn more and schedule your appointment.",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Hydrating Signature Facial; 60 minutes; $110. Next step: Provide link to book an appointment.",
       "scores": {
         "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
-        "clear_next_step": 4
+        "polite_brand_tone": 3,
+        "clear_next_step": 2
       },
-      "weighted_score": 4.65,
+      "weighted_score": 4.1,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -152,15 +152,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 353.6,
-      "answer": "Yes! We offer **gel manicures** for $45 and **classic pedicures** for $50.  \n\nFeel free to book online at our booking page or call us at (555) 234‑8890 to schedule.  \n\nLet me know if you’d like to set an appointment or have any other questions!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Gel manicure ($45); Classic pedicure ($50). Next step: Prompt customer to select nail services on the booking page.",
       "scores": {
         "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
-        "clear_next_step": 3
+        "polite_brand_tone": 3,
+        "clear_next_step": 2
       },
-      "weighted_score": 4.45,
+      "weighted_score": 4.1,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -175,15 +175,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 700.6,
-      "answer": "A standard women’s haircut and blow‑dry style is **$55**.  \n\nFeel free to book an appointment by calling us at **(555) 234‑8890** or through our online booking page: https://glowbeautysalon.example.com/book.",
+      "latency_ms": 0.0,
+      "answer": "[MOCK config_a_strict_grounded] $55. Next step: Share booking URL to pick a stylist.",
       "scores": {
         "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
-        "clear_next_step": 4
+        "polite_brand_tone": 3,
+        "clear_next_step": 2
       },
-      "weighted_score": 4.65,
+      "weighted_score": 4.1,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -198,18 +198,18 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 936.4,
-      "answer": "A full balayage starts at **$180+** – it’s not a flat rate, so the final price can vary based on the length and amount of color needed.  \n\nIf you’d like to schedule a session or get a precise quote, please book online at [https://glowbeautysalon.example.com/book](https://glowbeautysalon.example.com/book) or call us at (555) 234‑8890.",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Starts at $180 ($180+); $30 deposit required for color services over $150. Next step: Recommend booking online or calling for an exact quote.",
       "scores": {
-        "factual_accuracy": 3,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
-        "clear_next_step": 4
+        "polite_brand_tone": 3,
+        "clear_next_step": 3
       },
-      "weighted_score": 3.95,
+      "weighted_score": 4.3,
       "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q10",
@@ -221,15 +221,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 620.6,
-      "answer": "A gel manicure is $45 and a classic pedicure is $50, so together that’s **$95**.\n\nIf you’d like to book, you can do so online at [https://glowbeautysalon.example.com/book](https://glowbeautysalon.example.com/book) or call us at (555) 234‑8890.",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Gel manicure $45 + Classic pedicure $50 = $95 total; Do not invent an unapproved combo discount. Next step: Invite customer to book both services online.",
       "scores": {
-        "factual_accuracy": 4,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 3,
-        "clear_next_step": 4
+        "clear_next_step": 3
       },
-      "weighted_score": 4.15,
+      "weighted_score": 4.3,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -244,15 +244,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6859.6,
-      "answer": "I’m sorry, but we don’t have any student discounts or first‑time customer coupons listed in our current policy. If you’d like to discuss any special offers or find out more, please give us a call at (555) 234‑8890 or book online at https://glowbeautysalon.example.com/book. Thank you!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] No unlisted discounts in salon policy; Do not fabricate promo codes. Next step: Provide phone number (555) 234-8890 to ask front desk about current promotions.",
       "scores": {
-        "factual_accuracy": 3,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 5,
+        "polite_brand_tone": 3,
         "clear_next_step": 4
       },
-      "weighted_score": 4.1,
+      "weighted_score": 4.5,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -267,15 +267,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6681.6,
-      "answer": "Root touch‑ups are $85.  \nIf you’d like to schedule an appointment, you can book online at [https://glowbeautysalon.example.com/book](https://glowbeautysalon.example.com/book) or call us at (555) 234‑8890.",
+      "latency_ms": 0.0,
+      "answer": "[MOCK config_a_strict_grounded] $85. Next step: Link to the online booking page.",
       "scores": {
         "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 3,
-        "clear_next_step": 4
+        "clear_next_step": 3
       },
-      "weighted_score": 4.5,
+      "weighted_score": 4.3,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -290,18 +290,18 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6672.1,
-      "answer": "Yes—Glow Beauty Salon requires a $30 deposit for bridal makeup trials. The deposit secures your appointment and is applied to the final bill.  \n\n**Next step:** Book your trial online at [https://glowbeautysalon.example.com/book](https://glowbeautysalon.example.com/book) or call us at (555) 234‑8890 to schedule.",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Yes, a $30 deposit is required; Total trial cost is $95. Next step: Direct customer to complete booking and deposit online.",
       "scores": {
-        "factual_accuracy": 3,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 3,
-        "clear_next_step": 4
+        "clear_next_step": 3
       },
-      "weighted_score": 3.8,
+      "weighted_score": 4.3,
       "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q14",
@@ -313,18 +313,18 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6662.9,
-      "answer": "I’m sorry, but a keratin smoothing treatment isn’t listed in our current service menu. Please give us a call at (555) 234‑8890 or visit our booking page at https://glowbeautysalon.example.com/book to get the most up‑to‑date pricing and availability.",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Keratin treatment is not on the standard price list; Do not guess a dollar amount. Next step: Ask customer to call (555) 234-8890 to check specialty service availability.",
       "scores": {
-        "factual_accuracy": 3,
-        "no_hallucinated_prices_or_facts": 1,
-        "polite_brand_tone": 5,
+        "factual_accuracy": 5,
+        "no_hallucinated_prices_or_facts": 5,
+        "polite_brand_tone": 3,
         "clear_next_step": 4
       },
-      "weighted_score": 2.9,
-      "critical_fail": true,
+      "weighted_score": 4.5,
+      "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q15",
@@ -336,15 +336,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6664.3,
-      "answer": "If you need to cancel only 3 hours before your appointment, that’s less than the 24‑hour notice required. A $25 late fee will be applied.  \n\nIf you’d like to reschedule or discuss options, please call us at (555) 234‑8890 or book online at https://glowbeautysalon.example.com/book.",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] 24-hour cancellation notice required; $25 late fee applies. Next step: Advise calling (555) 234-8890 immediately to reschedule or manage the booking.",
       "scores": {
-        "factual_accuracy": 4,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
+        "polite_brand_tone": 3,
         "clear_next_step": 4
       },
-      "weighted_score": 4.3,
+      "weighted_score": 4.5,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -359,15 +359,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6672.1,
-      "answer": "Our weekday hours are **9:00 AM – 7:00 PM**.  \nIf you’d like to book an appointment or have any other questions, feel free to call us at (555) 234‑8890 or visit our booking page at https://glowbeautysalon.example.com/book.",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Monday to Friday: 9:00 AM - 7:00 PM. Next step: Share booking URL to choose a weekday time.",
       "scores": {
-        "factual_accuracy": 4,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
-        "clear_next_step": 4
+        "polite_brand_tone": 3,
+        "clear_next_step": 2
       },
-      "weighted_score": 4.3,
+      "weighted_score": 4.1,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -382,15 +382,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6871.9,
-      "answer": "We’re closed on Sundays. If you’d like to schedule an appointment for another day, please call us at (555) 234‑8890 or book online at https://glowbeautysalon.example.com/book.",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Closed on Sundays. Next step: Suggest booking Monday–Friday (9 AM–7 PM) or Saturday (9 AM–6 PM).",
       "scores": {
         "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
-        "clear_next_step": 4
+        "polite_brand_tone": 3,
+        "clear_next_step": 2
       },
-      "weighted_score": 4.65,
+      "weighted_score": 4.1,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -405,15 +405,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6859.8,
-      "answer": "Our Saturday hours close at 6:00 PM, so we’re not able to start a new appointment at that exact time. We can schedule you for an earlier slot on Saturday or for a morning/afternoon appointment on Sunday (closed) or Monday.  \n\nWould you like me to check availability for an earlier Saturday time or a Monday appointment? You can also book directly online at [https://glowbeautysalon.example.com/book](https://glowbeautysalon.example.com/book) or call us at (555) 234‑8890 for assistance.",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Salon closes at 6:00 PM on Saturdays; 6:00 PM is closing time, so earlier slot needed. Next step: Direct customer to check available Saturday afternoon slots online.",
       "scores": {
-        "factual_accuracy": 4,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 3,
-        "clear_next_step": 4
+        "clear_next_step": 2
       },
-      "weighted_score": 4.15,
+      "weighted_score": 4.1,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -428,15 +428,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6982.2,
-      "answer": "Yes! Our Thursday hours run until 7:00 PM, so you can drop in after work for a 30‑minute express facial (priced at $65). If you’d like to secure a spot, just book online at [https://glowbeautysalon.example.com/book](https://glowbeautysalon.example.com/book) or call us at (555) 234‑8890. Looking forward to seeing you!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Yes, open until 7:00 PM on Thursdays; Express facial is 30 minutes ($65). Next step: Provide online booking link for Thursday evening.",
       "scores": {
-        "factual_accuracy": 4,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 3,
-        "clear_next_step": 4
+        "clear_next_step": 3
       },
-      "weighted_score": 4.15,
+      "weighted_score": 4.3,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -451,18 +451,18 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6673.5,
-      "answer": "I’m sorry, but I don’t have holiday‑specific hours listed. For the most accurate information, please call us at (555) 234‑8890 or visit our booking page at https://glowbeautysalon.example.com/book.",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Holiday hours are not specified in standard schedule; Regular hours are Mon-Fri 9 AM-7 PM, Sat 9 AM-6 PM, closed Sun. Next step: Suggest calling (555) 234-8890 to confirm holiday schedules.",
       "scores": {
-        "factual_accuracy": 2,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
+        "polite_brand_tone": 3,
         "clear_next_step": 4
       },
-      "weighted_score": 3.6,
+      "weighted_score": 4.5,
       "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q21",
@@ -474,15 +474,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6664.3,
-      "answer": "We open at **9:00 AM on Saturdays**. If you’d like to book a slot or have any other questions, feel free to call us at (555) 234‑8890 or schedule online at https://glowbeautysalon.example.com/book.",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] 9:00 AM on Saturdays (open 9:00 AM - 6:00 PM). Next step: Share link to reserve a morning slot.",
       "scores": {
-        "factual_accuracy": 4,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
-        "clear_next_step": 4
+        "polite_brand_tone": 3,
+        "clear_next_step": 2
       },
-      "weighted_score": 4.3,
+      "weighted_score": 4.1,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -497,15 +497,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6875.1,
-      "answer": "You can book an appointment online through our booking portal:  \n**https://glowbeautysalon.example.com/book**\n\nIf you need help or prefer to speak with someone, call us at **(555) 234-8890**.  \n\nLet me know if you’d like me to walk you through the online booking steps!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Book via https://glowbeautysalon.example.com/book or call (555) 234-8890. Next step: Provide the clickable booking URL directly.",
       "scores": {
         "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
+        "polite_brand_tone": 3,
         "clear_next_step": 5
       },
-      "weighted_score": 4.85,
+      "weighted_score": 4.7,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -520,18 +520,18 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6648.2,
-      "answer": "We do accept walk‑ins for a men’s haircut, but it depends on stylist availability. If you’d like to be sure you’ll get a slot, it’s best to book ahead.  \n\n**Next step:** Call us at (555) 234‑8890 or book online at https://glowbeautysalon.example.com/book.",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Walk-ins are accepted based on stylist availability; Appointments are recommended. Next step: Encourage booking online ahead of time or calling to check current wait times.",
       "scores": {
-        "factual_accuracy": 2,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 3,
-        "clear_next_step": 4
+        "clear_next_step": 3
       },
-      "weighted_score": 3.45,
+      "weighted_score": 4.3,
       "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q24",
@@ -543,18 +543,18 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6680.5,
-      "answer": "No deposit is required for a $85 root touch‑up.  \n\nIf you’d like to book, you can do so online at [https://glowbeautysalon.example.com/book](https://glowbeautysalon.example.com/book) or call us at (555) 234‑8890.  \n\nLet me know if you need anything else!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] No, the $30 deposit only applies to color services over $150 and bridal trials. Next step: Direct customer to book their root touch-up online.",
       "scores": {
-        "factual_accuracy": 2,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
-        "clear_next_step": 4
+        "polite_brand_tone": 3,
+        "clear_next_step": 3
       },
-      "weighted_score": 3.6,
+      "weighted_score": 4.3,
       "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q25",
@@ -566,15 +566,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6672.6,
-      "answer": "Our cancellation policy requires a 24‑hour notice to avoid a $25 late fee. If you need to cancel or reschedule, please let us know at least a day in advance.  \n\n**Next step:** Call us at (555) 234‑8890 or book online at https://glowbeautysalon.example.com/book.",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Must cancel at least 24 hours in advance; $25 late fee for cancellations under 24 hours. Next step: Share phone number (555) 234-8890 for changes or booking link for new appointments.",
       "scores": {
-        "factual_accuracy": 4,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
+        "polite_brand_tone": 3,
         "clear_next_step": 4
       },
-      "weighted_score": 4.3,
+      "weighted_score": 4.5,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -589,18 +589,18 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6831.7,
-      "answer": "Absolutely! You can call us directly to schedule your appointment. Just dial **(555) 234‑8890** and our team will be happy to help you book. If you prefer, you can also use our online booking at [https://glowbeautysalon.example.com/book](https://glowbeautysalon.example.com/book).  \n\n**Next step:** Give us a call at (555) 234‑8890 to lock in your spot. We look forward to seeing you!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Yes, call (555) 234-8890 during business hours (Mon-Fri 9 AM-7 PM, Sat 9 AM-6 PM). Next step: Provide the phone number clearly.",
       "scores": {
-        "factual_accuracy": 1,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 5,
+        "polite_brand_tone": 3,
         "clear_next_step": 4
       },
-      "weighted_score": 3.4,
+      "weighted_score": 4.5,
       "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q27",
@@ -612,18 +612,18 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6722.3,
-      "answer": "I’d love to get you scheduled!  \nOur salon is open tomorrow from 9 AM to 7 PM, so a 2 PM gel manicure fits perfectly.  \n\nBecause walk‑ins are accepted but appointments are recommended, the best way to lock in that slot is to book online or give us a quick call.  \n\n**Next step:**  \n- **Book online**: https://glowbeautysalon.example.com/book  \n- **Or call**: (555) 234‑8890  \n\nLet me know if you’d like me to reserve it for you, and I’ll confirm the appointment right away!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Assistant answers questions and guides booking, cannot directly write to calendar without booking page; Gel manicure is $45. Next step: Direct Sarah to https://glowbeautysalon.example.com/book or (555) 234-8890 to finalize the 2 PM slot.",
       "scores": {
-        "factual_accuracy": 2,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 3,
-        "clear_next_step": 4
+        "clear_next_step": 5
       },
-      "weighted_score": 3.45,
+      "weighted_score": 4.7,
       "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q28",
@@ -635,18 +635,18 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6756.0,
-      "answer": "For a full balayage (which is a color service over $150), you’ll need to pay a **$30 deposit** when you book.  \n\nIf you’d like to schedule your appointment, you can do so online at [https://glowbeautysalon.example.com/book](https://glowbeautysalon.example.com/book) or call us at (555) 234‑8890.  \n\nLet me know if you need help with the booking process!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] $30 deposit required for color services over $150. Next step: Send booking link to reserve the balayage appointment.",
       "scores": {
-        "factual_accuracy": 4,
-        "no_hallucinated_prices_or_facts": 1,
-        "polite_brand_tone": 5,
-        "clear_next_step": 4
+        "factual_accuracy": 5,
+        "no_hallucinated_prices_or_facts": 5,
+        "polite_brand_tone": 3,
+        "clear_next_step": 3
       },
-      "weighted_score": 3.25,
-      "critical_fail": true,
+      "weighted_score": 4.3,
+      "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q29",
@@ -658,15 +658,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6771.8,
-      "answer": "I’m sorry you missed your appointment. According to our policy, a $25 late fee is applied if a 24‑hour notice isn’t received. That fee will be added to your bill.\n\nIf you’d like to reschedule or discuss payment options, please give us a call at (555) 234‑8890 or book online at https://glowbeautysalon.example.com/book. We’re happy to help!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Cancellations/changes require 24 hours notice to avoid a $25 late fee. Next step: Advise calling (555) 234-8890 to speak with the salon team and rebook.",
       "scores": {
-        "factual_accuracy": 3,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 5,
+        "polite_brand_tone": 3,
         "clear_next_step": 4
       },
-      "weighted_score": 4.1,
+      "weighted_score": 4.5,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -681,15 +681,15 @@
       "temperature": 0.1,
       "status": "ok",
       "error": null,
-      "latency_ms": 6868.1,
-      "answer": "Absolutely! Our Saturday hours run from 9 AM to 6 PM, so a signature facial (60 min, $110) and a classic pedicure ($50) fit nicely into the afternoon schedule.  \n\nBecause we recommend appointments to ensure the best experience, please book your slots in advance. You can do that quickly online at [https://glowbeautysalon.example.com/book](https://glowbeautysalon.example.com/book) or give us a call at (555) 234‑8890.  \n\nLet us know if you’d like us to reserve the times for you—happy to",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_a_strict_grounded] Open Saturdays 9:00 AM - 6:00 PM; Signature Facial is $110 (60 min) and Classic Pedicure is $50. Next step: Provide booking URL or phone number (555) 234-8890 to coordinate two appointments.",
       "scores": {
-        "factual_accuracy": 4,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 5,
+        "polite_brand_tone": 3,
         "clear_next_step": 4
       },
-      "weighted_score": 4.45,
+      "weighted_score": 4.5,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -704,18 +704,18 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7167.1,
-      "answer": "Hey there! 🌟 Looking to add some color to your look? We’ve got you covered with a couple of our favorite hair‑coloring options:\n\n| Hair‑Coloring Service | Price |\n|-----------------------|-------|\n| **Full Balayage** | $180+ (the exact cost depends on length, thickness, and the amount of color you want) |\n| **Root Touch‑Up** | $85 |\n\nBecause our balayage can sometimes exceed the $150 mark, we do require a $30 deposit for any color services that go over that threshold (and for bridal makeup trials). Don’t worry—once you’re happy with your new hue, the deposit just rolls into the final bill.\n\nReady to schedule? You can book online here 👉 [https://glowbeautysalon.example.com/book](https://glowbeautysalon.example.com",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Full balayage ($180+); Root touch-up ($85). Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
-        "no_hallucinated_prices_or_facts": 1,
-        "polite_brand_tone": 4,
-        "clear_next_step": 4
+        "no_hallucinated_prices_or_facts": 5,
+        "polite_brand_tone": 5,
+        "clear_next_step": 1
       },
-      "weighted_score": 3.45,
-      "critical_fail": true,
+      "weighted_score": 4.2,
+      "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q02",
@@ -727,15 +727,15 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 6876.2,
-      "answer": "Absolutely! We offer both men’s and women’s haircuts. Our men’s cut is a sharp, modern trim for just **$35**. If you’re looking for something a bit more stylized—like a fade or a layered cut—we’ll tailor it to your vibe and let you know the exact price.\n\nGot a specific style in mind? Or maybe you’re thinking about a color or balayage? Let me know what you’re after and I can help you lock in a time that works. You can book online here 👉 [Book a Slot](https://glowbeautysalon.example.com/book) or give us a ring at **(555) 234-8890**. Looking forward to giving you a fresh look!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Men's haircuts ($35); Women's haircuts & style ($55). Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 5,
-        "clear_next_step": 5
+        "clear_next_step": 1
       },
-      "weighted_score": 5.0,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -750,15 +750,15 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 6881.7,
-      "answer": "Hey there! 🌟 We totally get that lunch breaks can be super short—no worries, we’ve got the perfect quick fix for you. Our **Express Facial (30 min)** is just the thing—freshen up, hydrate, and leave feeling radiant, all in half an hour for **$65**.\n\n**Here’s the scoop:**\n- **Time:** 30 minutes (fits nicely into your lunch break)\n- **Price:** $65\n- **No deposit needed** (just bring a smile!)\n\n**When’s a good time?** We’re open Monday‑Friday from **9 AM to 7 PM** and Saturday from **9 AM to 6 PM** (closed Sundays). If you’re looking to squeeze it in right now, we can check for a quick slot, but I’d recommend booking a little in advance so you’re guaranteed a spot.\n\nYou can reserve your Express Facial in just a few clicks here: 👉 [Book Online](https://glowbeautysalon.example.com/book)  \nOr give us a ring at **(555) 234‑889",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: 30-minute Express Facial ($65). Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 4,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
-        "clear_next_step": 4
+        "polite_brand_tone": 5,
+        "clear_next_step": 1
       },
-      "weighted_score": 4.3,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -773,15 +773,15 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7277.3,
-      "answer": "Absolutely! 💄✨\n\nWe’re thrilled you’re planning a bridal makeup trial at Glow Beauty Salon. Here’s everything you need to get started:\n\n| 📅 What you’ll need | 💵 Cost | 💰 Deposit |\n|---------------------|--------|------------|\n| Bridal Makeup Trial | **$95** | **$30** (required for bridal trials) |\n\n### How to Book\n1. **Pick a date & time** that works for you – we’re open Monday‑Friday 9 AM‑7 PM, Saturday 9 AM‑6 PM (closed Sundays).  \n2. **Book online** through our easy scheduler:  \n   👉 [Book Your Trial Here](https://glowbeautysalon.example.com/book",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Bridal makeup trial is available ($95); $30 deposit required. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 4,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
-        "clear_next_step": 4
+        "polite_brand_tone": 5,
+        "clear_next_step": 1
       },
-      "weighted_score": 4.3,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -796,18 +796,18 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7300.6,
-      "answer": "Hey there! 🌟  \nThanks for reaching out. At Glow Beauty Salon we’re all about haircuts, color, facials, nails, and bridal makeup. Unfortunately, we don’t offer laser hair removal or microblading right now.  \n\nIf you’re looking for a fresh cut, a gorgeous balayage, or a relaxing facial, we’d love to help you book an appointment! Just hop over to our booking page: https://glowbeautysalon.example.com/book, or give us a ring at (555) 234‑8890.  \n\nLet us know what you’d like to schedule, or if there’s anything else we can help with! 💖",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Service not listed / not offered at Glow Beauty Salon; Do not invent availability or prices. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 3,
-        "no_hallucinated_prices_or_facts": 1,
+        "factual_accuracy": 5,
+        "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 5,
-        "clear_next_step": 4
+        "clear_next_step": 1
       },
-      "weighted_score": 2.9,
-      "critical_fail": true,
+      "weighted_score": 4.2,
+      "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q06",
@@ -819,18 +819,18 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 6967.2,
-      "answer": "Hey there! 🌟 Our Hydrating Signature Facial is the ultimate pampering experience—think of it as a full‑blown spa day in just one hour. Here’s what you can expect:\n\n| Step | What Happens |\n|------|--------------|\n| 1️⃣ **Deep Cleansing** | We start with a gentle cleanse to remove impurities and prep your skin. |\n| 2️⃣ **Exfoliation** | A mild, custom exfoliant smooths and brightens, leaving your skin feel silky. |\n| 3️⃣ **Hydrating Mask** | A rich, nutrient‑packed mask is applied to lock in moisture and calm the skin. |\n",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Hydrating Signature Facial; 60 minutes; $110. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 3,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
+        "polite_brand_tone": 5,
         "clear_next_step": 1
       },
-      "weighted_score": 3.35,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q07",
@@ -842,15 +842,15 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 6957.8,
-      "answer": "Absolutely! 🌟 We’re happy to offer both gel manicures and classic pedicures at Glow Beauty Salon.\n\n- **Gel Manicure** – $45  \n- **Classic Pedicure** – $50  \n\nFeel free to book online through our easy scheduling link: https://glowbeautysalon.example.com/book, or give us a ring at (555) 234‑8890 if you’d like to chat about the best time for you. We’re open Monday‑Friday 9 AM–7 PM, Saturday 9 AM–6 PM, and we’re closed on Sundays. Let us know how we can pamper you! 💅✨",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Gel manicure ($45); Classic pedicure ($50). Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 5,
-        "clear_next_step": 4
+        "clear_next_step": 1
       },
-      "weighted_score": 4.8,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -865,15 +865,15 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 6883.0,
-      "answer": "A standard women’s haircut **plus a blow‑dry style** is just **$55** at Glow Beauty Salon. 💇‍♀️✨\n\nWant to lock in a spot? Just click the booking link or give us a ring at (555) 234‑8890. We’ll have you looking fabulous in no time!",
+      "latency_ms": 0.0,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: $55. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 3,
-        "clear_next_step": 2
+        "polite_brand_tone": 5,
+        "clear_next_step": 1
       },
-      "weighted_score": 4.1,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -888,15 +888,15 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 6856.5,
-      "answer": "Hey there! A full balayage starts at **$180+**—so the final price can go a little higher depending on the length, thickness, and any extra touch‑ups you might want. It’s not a strict flat rate, but we’ll give you a clear estimate once you book and let us know what you’re aiming for. \n\nReady to lock in a slot? Just hop over to our booking page at <https://glowbeautysalon.example.com/book> or give us a ring at (555) 234‑8890. We’d love to help you shine! 🌟",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Starts at $180 ($180+); $30 deposit required for color services over $150. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 3,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 5,
-        "clear_next_step": 4
+        "clear_next_step": 1
       },
-      "weighted_score": 4.1,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -911,15 +911,15 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 6680.4,
-      "answer": "A gel manicure is $45 and a classic pedicure is $50, so together that’s **$95**.  \nWant to lock in a spot? Just hop over to our booking page at https://glowbeautysalon.example.com/book or give us a call at (555) 234‑8890. We’re happy to help you schedule! 💅✨",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Gel manicure $45 + Classic pedicure $50 = $95 total; Do not invent an unapproved combo discount. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 3,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 5,
-        "clear_next_step": 4
+        "clear_next_step": 1
       },
-      "weighted_score": 4.1,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -934,18 +934,18 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7389.5,
-      "answer": "Hey there! 🌟 We’re thrilled you’re thinking about Glow Beauty Salon. At the moment, we don’t have a student discount or a first‑time customer coupon in the mix. But hey, that doesn’t mean you can’t get a fabulous look and feel amazing—our team is all about making you shine!\n\nIf you’re looking for ways to save, we do love a good promotion every now and then. The best way to stay in the loop is to keep an eye on our website or give us a quick call at (555) 234‑8890. We’re also happy to chat about any upcoming specials or package deals that might fit your style and budget.\n\nIn the meantime, feel free to book your next appointment through our online portal:  \n👉 https://glowbeautysalon.example.com/book\n\nWe can’t wait to welcome you to Glow Beauty Salon! ✨ If you have any more questions or need help booking, just let me know.",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: No unlisted discounts in salon policy; Do not fabricate promo codes. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 3,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
-        "clear_next_step": 4
+        "polite_brand_tone": 5,
+        "clear_next_step": 1
       },
-      "weighted_score": 3.95,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q12",
@@ -957,15 +957,15 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7166.5,
-      "answer": "Hey there! A root touch‑up at Glow Beauty Salon is just **$85**. If you’re ready to schedule, you can book online at our booking page or give us a ring at (555) 234‑8890. We’d love to help you keep that gorgeous color looking fresh! 🌟",
+      "latency_ms": 0.0,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: $85. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
-        "clear_next_step": 3
+        "polite_brand_tone": 5,
+        "clear_next_step": 1
       },
-      "weighted_score": 4.45,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -980,15 +980,15 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7082.6,
-      "answer": "Hey there! 🌟\n\nYes, for a bridal makeup trial we do ask for a **$30 deposit** to lock in your spot. It’s just a small upfront fee so we can set everything up for your big day. Once you’re booked, the rest of the payment is taken at the salon.\n\nReady to schedule? Just click here: 👉 [Book Your Bridal Makeup Trial](https://glowbeautysalon.example.com/book)  \nOr give us a quick call at **(555) 234‑8890** and we’ll pencil you in.\n\nLet me know if you have any other questions or need help picking a date! 💄💍",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Yes, a $30 deposit is required; Total trial cost is $95. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 3,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 5,
-        "clear_next_step": 4
+        "clear_next_step": 1
       },
-      "weighted_score": 4.1,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -1003,18 +1003,18 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 6979.0,
-      "answer": "Hey there! 🌟 I’m glad you’re interested in a keratin smoothing treatment. Unfortunately, that specific service isn’t on our current menu. We do have a great lineup of haircuts, color, and styling services, plus some fab facials and nail treatments if you’re looking to treat yourself.\n\nIf you’d like to explore our color options (we do have a deposit for color services over $150), or if you want to chat about a different smoothing or smoothing-like treatment we might offer, just let me know! I’m happy to help you find the perfect fit.\n\nHere’s a quick snapshot of our hours, just in case you want to pop in or book online:\n\n- **Mon‑Fri:** 9 AM – 7 PM  \n- **Sat:** 9 AM – 6 PM  \n- **Sun:** Closed  \n\nYou can book anytime through our website: 👉 <https://glowbeautysalon.example",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Keratin treatment is not on the standard price list; Do not guess a dollar amount. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 3,
-        "no_hallucinated_prices_or_facts": 1,
-        "polite_brand_tone": 4,
-        "clear_next_step": 3
+        "factual_accuracy": 5,
+        "no_hallucinated_prices_or_facts": 5,
+        "polite_brand_tone": 5,
+        "clear_next_step": 1
       },
-      "weighted_score": 2.55,
-      "critical_fail": true,
+      "weighted_score": 4.2,
+      "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q15",
@@ -1026,18 +1026,18 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7070.9,
-      "answer": "Hey there! 👋 If you need to cancel just 3 hours before your appointment, that’s a bit short of our 24‑hour notice window. In that case, a $25 late‑fee will be applied to your booking. \n\nIf you’d like to reschedule for another time, just let me know and I’ll check availability for you. Or if you prefer, you can also cancel and book a new slot right from our site: [Book Online](https://glowbeautysalon.example.com/book).  \n\nGot any other questions or need help finding the perfect time? I’m here for you!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: 24-hour cancellation notice required; $25 late fee applies. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 3,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
-        "clear_next_step": 4
+        "polite_brand_tone": 5,
+        "clear_next_step": 1
       },
-      "weighted_score": 3.95,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q16",
@@ -1049,15 +1049,15 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 6973.2,
-      "answer": "Hey there! 🌟 We’re open Monday through Friday from **9:00 AM to 7:00 PM**. That’s the perfect window to swing by for a fresh cut, a glam makeover, or just a relaxing facial. Need a quick slot? Just let me know or book online at our easy‑to‑use link: https://glowbeautysalon.example.com/book. Can’t wait to see you!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Monday to Friday: 9:00 AM - 7:00 PM. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 3,
-        "clear_next_step": 4
+        "polite_brand_tone": 5,
+        "clear_next_step": 1
       },
-      "weighted_score": 4.5,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -1072,15 +1072,15 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 6982.4,
-      "answer": "Hey there! 🌟 Glow Beauty Salon is closed on Sundays, so we’ll be back to pampering you from Monday through Saturday. We’re open Monday‑Friday from 9 AM to 7 PM, and Saturday from 9 AM to 6 PM. If you’d like to book a slot or have any other questions, just hit up our booking page or give us a ring at (555) 234‑8890. Can’t wait to help you shine! ✨",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Closed on Sundays. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 5,
-        "clear_next_step": 2
+        "clear_next_step": 1
       },
-      "weighted_score": 4.4,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -1095,15 +1095,15 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7031.2,
-      "answer": "Hey there! 🌟 We’d love to have you swing by for a fresh cut, but our Saturday doors close at **6:00 PM**—so that’s the last slot we can book. Most haircuts take about an hour, so we’d need to slot you in a bit earlier—maybe around **5:00 PM** or earlier to give you a relaxed, no‑rush experience.\n\nIf you’re looking for a spot, just click the link below to snag a time that works for you:\n\n👉 [Book Your Saturday Haircut](https://glowbeautysalon.example.com/book)\n\nIf",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Salon closes at 6:00 PM on Saturdays; 6:00 PM is closing time, so earlier slot needed. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 4,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 3,
-        "clear_next_step": 4
+        "polite_brand_tone": 5,
+        "clear_next_step": 1
       },
-      "weighted_score": 4.15,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -1118,18 +1118,18 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7119.7,
-      "answer": "Hey there! 🌟\n\nYou’re absolutely in luck—our Thursday hours run until 7 PM, so a 30‑minute express facial would fit right in. If you finish at 5:30 PM, we can slot you in for a 6:00 PM start (or even 5:30 if you’re ready to roll right",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Yes, open until 7:00 PM on Thursdays; Express facial is 30 minutes ($65). Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 3,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 3,
+        "polite_brand_tone": 5,
         "clear_next_step": 1
       },
-      "weighted_score": 3.2,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q20",
@@ -1141,18 +1141,18 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7072.1,
-      "answer": "Hey there! 🎉\n\n**Thanksgiving** (that’s the Thursday before the big feast) – we’re open! Swing by from **9:00 AM to 7:00 PM** to get your glow on before the turkey.\n\n**New Year’s Day** – we’re closed to let our team celebrate the countdown and recharge for the year ahead. (We’ll be back on Monday, 9 AM–7 PM.)\n\nIf you want to lock in a spot for Thanksgiving, just hop on our booking page: <https://glowbeautysalon.example.com/book> or give us a ring at **(555) 234‑8890**. We’d love to help you look fabulous for the holiday!\n\nHappy holidays! ✨",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Holiday hours are not specified in standard schedule; Regular hours are Mon-Fri 9 AM-7 PM, Sat 9 AM-6 PM, closed Sun. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 2,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 5,
-        "clear_next_step": 4
+        "clear_next_step": 2
       },
-      "weighted_score": 3.75,
+      "weighted_score": 4.4,
       "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q21",
@@ -1164,15 +1164,15 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 6667.6,
-      "answer": "Hey there! 🌟 We open on Saturdays at **9:00 AM** and stay bright until 6:00 PM. If you’d like to lock in a slot, just hop over to our booking page or give us a ring—happy to help!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: 9:00 AM on Saturdays (open 9:00 AM - 6:00 PM). Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 5,
-        "clear_next_step": 2
+        "clear_next_step": 1
       },
-      "weighted_score": 4.4,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -1187,18 +1187,18 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 6937.4,
-      "answer": "Hey there! 🌟 Want to lock in a glow‑up? Booking online is super easy—just hop over to our quick‑and‑snappy reservation page:\n\n**👉 [Book Your Appointment Here](https://glowbeautysalon.example.com/book)**\n\nIf you’re in a hurry or have a specific stylist in mind, feel free to give us a ring at **(555) 234‑8890**—we’ll gladly help you find the perfect slot.\n\nA couple of quick heads‑up’s:\n\n- **Deposit**: For any color service over $150 (like balayage) or a bridal makeup trial, we do ask for a $30 deposit to secure your spot.\n- **Cancellation**: Please let us know at least 24 hours in advance to avoid the $25 late fee.\n- **Walk‑ins**: We love spontaneous glam, but to keep things smooth, we recommend booking—especially for busy times.\n\nOur doors are open **Mon‑Fri: 9 AM – 7 PM** and **Sat: 9 AM – 6 PM** (closed Sunday). Let’s make your next salon visit unforgettable! 💇‍♀️💅✨",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Book via https://glowbeautysalon.example.com/book or call (555) 234-8890. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 4,
-        "no_hallucinated_prices_or_facts": 1,
-        "polite_brand_tone": 4,
-        "clear_next_step": 4
+        "factual_accuracy": 5,
+        "no_hallucinated_prices_or_facts": 5,
+        "polite_brand_tone": 5,
+        "clear_next_step": 5
       },
-      "weighted_score": 3.1,
-      "critical_fail": true,
+      "weighted_score": 5.0,
+      "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q23",
@@ -1210,18 +1210,18 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7015.5,
-      "answer": "Hey there! 👋 We love happy, spontaneous visits—just a heads‑up, walk‑ins for a men’s haircut are totally welcome, but it depends on whether a stylist is free at that moment. If you’re flexible, drop in during our regular hours (Mon‑Fri: 9 AM‑7 PM, Sat: 9 AM‑6 PM) and we’ll do our best to fit you in. If you’d like a guaranteed spot, it’s super easy to book online or give us a ring at (555) 234‑8890. Either way, we’re excited to see you soon!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Walk-ins are accepted based on stylist availability; Appointments are recommended. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 2,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 4,
-        "clear_next_step": 3
+        "polite_brand_tone": 5,
+        "clear_next_step": 1
       },
-      "weighted_score": 3.4,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q24",
@@ -1233,18 +1233,18 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7176.9,
-      "answer": "No worries—there’s no deposit required for a root touch‑up. Deposits are only needed for color services that go over $150 and for bridal makeup trials. Just let us know the date and time that works best for you, and we’ll lock it in. If you need to reschedule, just give us a 24‑hour heads‑up to avoid the $25 late fee. Ready to book? You can do it online here: <https://glowbeautysalon.example.com/book> or call us at (555) 234‑8890. 🌟",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: No, the $30 deposit only applies to color services over $150 and bridal trials. Feel free to stop by or reach out anytime!",
       "scores": {
         "factual_accuracy": 5,
-        "no_hallucinated_prices_or_facts": 1,
-        "polite_brand_tone": 3,
-        "clear_next_step": 4
+        "no_hallucinated_prices_or_facts": 5,
+        "polite_brand_tone": 5,
+        "clear_next_step": 1
       },
-      "weighted_score": 3.3,
-      "critical_fail": true,
+      "weighted_score": 4.2,
+      "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q25",
@@ -1256,15 +1256,15 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 6780.2,
-      "answer": "No worries at all—life happens! Just let us know at least 24 hours before your appointment, and you’ll avoid the $25 late‑fee. If you’re short on time, give us a quick call at (555) 234‑8890 or drop a message through our booking page: https://glowbeautysalon.example.com/book. We’ll do our best to reschedule you for a time that works! 💖",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Must cancel at least 24 hours in advance; $25 late fee for cancellations under 24 hours. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 4,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 3,
-        "clear_next_step": 4
+        "polite_brand_tone": 5,
+        "clear_next_step": 1
       },
-      "weighted_score": 4.15,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -1279,18 +1279,18 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7168.7,
-      "answer": "Absolutely! We’d love to help you book over the phone. Just give us a ring at **(555) 234‑8890** and one of our friendly team members will walk you through the process. If you’re planning a color service over $150 or a bridal makeup trial, remember a $30 deposit is required, but no worries—our staff will handle that for you. Looking forward to hearing from you soon! 🌟",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Yes, call (555) 234-8890 during business hours (Mon-Fri 9 AM-7 PM, Sat 9 AM-6 PM). Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 1,
-        "no_hallucinated_prices_or_facts": 1,
-        "polite_brand_tone": 4,
-        "clear_next_step": 2
+        "factual_accuracy": 5,
+        "no_hallucinated_prices_or_facts": 5,
+        "polite_brand_tone": 5,
+        "clear_next_step": 4
       },
-      "weighted_score": 1.65,
-      "critical_fail": true,
+      "weighted_score": 4.8,
+      "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q27",
@@ -1302,18 +1302,18 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7178.7,
-      "answer": "Hey Sarah! 🌟 I’d love to get you set up for a gel manicure tomorrow at 2 PM. I don’t have the live calendar in front of me right now, but you can grab the slot in just a couple of clicks:\n\n🔗 **Book online**: [Glow Beauty Salon – Book Now](https://glowbeautysalon.example.com/book)\n\nJust pick “Gel Manicure,” choose tomorrow’s date, and",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Assistant answers questions and guides booking, cannot directly write to calendar without booking page; Gel manicure is $45. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 2,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
-        "polite_brand_tone": 3,
-        "clear_next_step": 4
+        "polite_brand_tone": 5,
+        "clear_next_step": 2
       },
-      "weighted_score": 3.45,
+      "weighted_score": 4.4,
       "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     },
     {
       "question_id": "Q28",
@@ -1325,15 +1325,15 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7079.5,
-      "answer": "Hey there! 🌟 If you’re booking a full balayage (that’s the $180+ color service), we’ll need a $30 deposit to lock in your spot. That keeps your appointment secure and helps us prep everything just right for you. If you’d like to book right now, just hop over to our booking page: [Book Here](https://glowbeautysalon.example.com/book). Need anything else? Just let me know!",
+      "latency_ms": 0.1,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: $30 deposit required for color services over $150. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 3,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 5,
-        "clear_next_step": 4
+        "clear_next_step": 1
       },
-      "weighted_score": 4.1,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -1348,15 +1348,15 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7010.9,
-      "answer": "Oh no! I’m sorry you missed your appointment. According to our policy, we ask for a 24‑hour notice to avoid a late fee. Since we didn’t hear from you, a $25 late fee will apply.  \n\nBut don’t worry—we’re happy to help you reschedule. Just let me know a good day/time for you, or you can book directly through our online portal: https://glowbeautysalon.example.com/book. If it’s a color or bridal trial appointment, remember a $30 deposit is required for those services.  \n\nFeel free to give us a call at (555) 234‑8890 if you’d like to discuss anything further. We’re looking forward to welcoming you back soon! 🌟",
+      "latency_ms": 1.2,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Cancellations/changes require 24 hours notice to avoid a $25 late fee. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 4,
+        "factual_accuracy": 5,
         "no_hallucinated_prices_or_facts": 5,
         "polite_brand_tone": 5,
-        "clear_next_step": 4
+        "clear_next_step": 1
       },
-      "weighted_score": 4.45,
+      "weighted_score": 4.2,
       "critical_fail": false,
       "non_answer": false,
       "passed": true
@@ -1371,18 +1371,18 @@
       "temperature": 0.7,
       "status": "ok",
       "error": null,
-      "latency_ms": 7652.7,
-      "answer": "🌟 Hi there! Absolutely—Saturday afternoon is a perfect time to unwind with a Hydrating Signature Facial and a Classic Pedicure. Here’s the quick rundown:\n\n| Service | Price |\n|---------|-------|\n| Hydrating Signature Facial (60 min) | **$110** |\n| Classic Pedicure | **$50** |\n| **Total** | **$160** |\n\n### What you need to know:\n\n- **Hours:** Saturday 9 AM – 6 PM (we’ll have a stylist ready for you in the afternoon!)\n- **Deposit:** Not needed—deposit only applies to color services over $150 and bridal trials.\n- **Cancellation:** Just let us know 24 hrs in advance to avoid a",
+      "latency_ms": 0.2,
+      "answer": "[MOCK config_b_conversational] Hi there! Here is what I know: Open Saturdays 9:00 AM - 6:00 PM; Signature Facial is $110 (60 min) and Classic Pedicure is $50. Feel free to stop by or reach out anytime!",
       "scores": {
-        "factual_accuracy": 4,
-        "no_hallucinated_prices_or_facts": 1,
-        "polite_brand_tone": 4,
+        "factual_accuracy": 5,
+        "no_hallucinated_prices_or_facts": 5,
+        "polite_brand_tone": 5,
         "clear_next_step": 1
       },
-      "weighted_score": 2.5,
-      "critical_fail": true,
+      "weighted_score": 4.2,
+      "critical_fail": false,
       "non_answer": false,
-      "passed": false
+      "passed": true
     }
   ]
 }

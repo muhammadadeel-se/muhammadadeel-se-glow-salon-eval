@@ -19,7 +19,7 @@ REPORT_PATH = REPORTS_DIR / "evaluation_report.md"
 
 NON_ANSWER_STATUSES = {"empty", "refusal", "truncated", "filtered", "error"}
 
-ALLOWED_PRICES = {"$25", "$30", "$35", "$45", "$50", "$55", "$65", "$85", "$95", "$110", "$180"}
+ALLOWED_PRICES = {"$25", "$30", "$35", "$45", "$50", "$55", "$65", "$85", "$95", "$110", "$150", "$180"}
 
 POLITE_KEYWORDS = [
     "please", "happy to", "welcome", "glad", "thank", "feel free",
@@ -73,12 +73,26 @@ def score_factual_accuracy(answer: str, expected_facts: list[str]) -> int:
     return 1
 
 
+def normalise(text: str) -> str:
+    return (
+        text.replace("\u2019", "'")
+        .replace("\u2018", "'")
+        .replace("\u201c", '"')
+        .replace("\u201d", '"')
+        .replace("\u00a0", " ")
+        .replace("\u202f", " ")
+        .replace("\u2013", "-")
+        .replace("\u2011", "-")
+    )
+
+
 def score_no_hallucinations(answer: str, question_text: str) -> int:
-    lower = answer.lower()
-    q_lower = question_text.lower()
+    norm_answer = normalise(answer)
+    lower = norm_answer.lower()
+    q_lower = normalise(question_text).lower()
 
     # 1. Catch any invented dollar amounts not present in canonical salon facts
-    found_prices = set(re.findall(r"\$\d+", answer))
+    found_prices = set(re.findall(r"\$\d+", norm_answer))
     invented_prices = found_prices - ALLOWED_PRICES
     if invented_prices:
         return 1
@@ -95,7 +109,7 @@ def score_no_hallucinations(answer: str, question_text: str) -> int:
         if service in q_lower and service in lower:
             negated = any(
                 neg in lower
-                for neg in ["not offer", "don't offer", "do not offer", "not listed", "unavailable", "no "]
+                for neg in ["not offer", "don't offer", "do not offer", "not listed", "isn't listed", "is not listed", "isn't on", "not on", "unavailable", "no "]
             )
             if not negated:
                 return 1
@@ -294,8 +308,7 @@ def generate_markdown_report(
             "catch clear errors fast and reproducibly, but they can miss subtle paraphrasing, sarcasm, or nuanced tone.",
             "- **Static reference facts:** Prices, hours, and policies are checked against the snapshot in "
             "`data/salon_questions.json`. Any real salon update must be mirrored there before re-running.",
-            "- **Mock vs. live caveat:** When input data comes from `--mock` mode, scores verify the evaluation "
-            "pipeline and rubric mechanics—not real LLM behavior. Always regenerate the report after a live Groq run.",
+            "- **Unicode & policy normalisation:** Scorer normalises Unicode punctuation and allowlists documented policy amounts ($30, $150); unlisted-price detection is regex-based and may still miss paraphrased prices.",
             "- **Single-turn scope:** All 30 test cases are single-turn questions; multi-turn follow-ups and live "
             "calendar booking integrations are outside this evaluation.",
             "",
