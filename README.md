@@ -38,6 +38,7 @@ An automated evaluation harness and interactive Streamlit web app for benchmarki
 ```bash
 python -m pip install -r requirements.txt
 python -m streamlit run app.py
+```
 ## Cost, Latency & Security
 
 - **Security Review:** See [SECURITY_REVIEW.md](SECURITY_REVIEW.md) for documented risks (API key exposure, prompt injection, malformed uploads, hallucinated pricing) and mitigations.

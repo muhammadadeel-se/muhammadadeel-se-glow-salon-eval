@@ -89,12 +89,21 @@ def build_table() -> str:
             f"${cost_per_req:.6f} | ${cost_per_1k:.4f} | ${cost_monthly:.2f} |"
         )
 
+    fallback_notes = []
+    for cfg, items in sorted(grouped.items()):
+        tok_data = [extract_tokens(i) for i in items]
+        est_count = sum(1 for t in tok_data if t[2] == "estimated")
+        fallback_notes.append(
+            f"- **Fallback count (`{cfg}`):** {est_count}/{len(items)} records used the `~4 chars/token` heuristic."
+        )
+
     lines.extend([
         "",
         "### Unit & Method Notes",
         "- **Latency:** Measured wall-clock response time per API call in milliseconds (`ms / req`).",
         "- **Tokens:** Average prompt and completion tokens **per single request** (`tok / req`), marked as `measured` when returned by the API or `estimated` (~4 chars/token) otherwise.",
         "- **Cost:** Calculated from average tokens/request using the reference rates above, shown **per request**, **per 1,000 requests**, and projected for **10,000 requests/month**.",
+        *fallback_notes,
         "",
     ])
     return "\n".join(lines)
