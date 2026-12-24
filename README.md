@@ -44,3 +44,11 @@ python -m streamlit run app.py
 - **Security Review:** See [SECURITY_REVIEW.md](SECURITY_REVIEW.md) for documented risks (API key exposure, prompt injection, malformed uploads, hallucinated pricing) and mitigations.
 - **Reproduce Cost & Latency Measurements:** Run `python cost_latency_report.py` to read `results/model_responses.json`, print the comparison table with explicit units (`ms / req`, `tok / req`, `USD / req`, `USD / 1,000 req`, `USD / 10k req/month`) and `measured` vs. `estimated` labels, and update the `## Cost & Latency Comparison` section in `reports/evaluation_report.md`.
 
+
+## Project Links & Handover
+
+- **Client Handover Guide:** [HANDOVER.md](HANDOVER.md)
+- **Evaluation Report:** [reports/evaluation_report.md](reports/evaluation_report.md)
+- **Security Review:** [SECURITY_REVIEW.md](SECURITY_REVIEW.md)
+- **Live Web App:** https://muhammadadeel-se-glow-salon-evalgit-ifyibcapplha8yuctr4rpte.streamlit.app/
+
