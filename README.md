@@ -52,3 +52,6 @@ python -m streamlit run app.py
 - **Security Review:** [SECURITY_REVIEW.md](SECURITY_REVIEW.md)
 - **Live Web App:** https://muhammadadeel-se-glow-salon-evalgit-ifyibcapplha8yuctr4rpte.streamlit.app/
 
+
+- **Demo Recording:** https://drive.google.com/file/d/1o0mt5CyRFQbF6jOx6Guu15-Mpm_DXaS0/view?usp=sharing
+
