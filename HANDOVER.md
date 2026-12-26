@@ -13,5 +13,5 @@ This guide explains how to set up, run, interpret, and maintain the **Glow Beaut
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/muhammadadeel-se/muhammadadeel-se-glow-salon-eval.git](https://github.com/muhammadadeel-se/muhammadadeel-se-glow-salon-eval.git)
+   git clone https://github.com/muhammadadeel-se/muhammadadeel-se-glow-salon-eval.git
    cd muhammadadeel-se-glow-salon-eval
